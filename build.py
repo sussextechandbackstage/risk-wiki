@@ -20,6 +20,15 @@ def title_rx(t):
     return (r"\b" if re.match(r"\w", t) else "") + rx + (r"\b" if re.search(r"\w$", t) else "")
 def band(n): return next(b[2] for b in D["bands"] if b[0] <= n <= b[1])
 
+# Under construction and stub notices come from D["site"]; whether a page is a stub comes from its own text.
+STUB = D["site"].get("stub")
+TEXT = {"risk": ["hazard", "controls", "additional"], "control": ["text"], "procedure": ["text"]}
+def is_stub(p):
+    f = TEXT.get(p["kind"])
+    return bool(STUB and f) and (sum(len(re.findall(r"\w+", p["src"].get(x) or "")) for x in f) < STUB["minWords"]
+                                 or any(m in (p["src"].get(x) or "") for m in STUB["markers"] for x in f))
+CONSTRUCTION = [f"> **{D['site']['underConstruction']}**", ""] if D["site"].get("underConstruction") else []
+
 # ---------- pages ----------
 P = []  # every page that can be linked to, in link-priority order
 for s in D["stakeholders"]:
@@ -88,7 +97,8 @@ for d in ("risks", "controls", "procedures", "stakeholders", "deprecated"):
 
 for p in P:
     s, seen, here = p["src"], set(), p["dir"]
-    L = [f"# {p['title']}", "", f"> {p['kind'].title()} · [Back to index](../README.md)", ""]
+    L = [f"# {p['title']}", "", f"> {p['kind'].title()} · [Back to index](../README.md)", "", *CONSTRUCTION,
+         *([f"> {STUB['notice']}", ""] if is_stub(p) else [])]
     if p["kind"] == "risk":
         n = score(p)
         L += [f"**Category:** {s['category']} · **Rank:** {rank[p['id']]} of {len(risks)} · **Year implemented:** {s['implemented']} · **Last modified:** {s['modified']}", ""]
@@ -112,7 +122,7 @@ for p in P:
 
 for dpr in D["deprecated"]:
     seen = set()
-    L = [f"# {dpr['title']} (deprecated)", "", f"> This entry is deprecated. It was part of the {dpr['implemented']} risk assessment and was removed in {dpr['deprecated']}. It is kept for reference only.", "",
+    L = [f"# {dpr['title']} (deprecated)", "", *CONSTRUCTION, f"> This entry is deprecated. It was part of the {dpr['implemented']} risk assessment and was removed in {dpr['deprecated']}. It is kept for reference only.", "",
          f"**Category:** {dpr['category']} · **Year implemented:** {dpr['implemented']} · **Last modified:** {dpr['modified']} · **Deprecated:** {dpr['deprecated']}", "",
          "## Who may be harmed", md_text(dpr["who"], None, "deprecated", set(), True), "",
          "## Controls", md_text(dpr["controls"], None, "deprecated", seen), "",
@@ -122,7 +132,7 @@ for dpr in D["deprecated"]:
 
 stake = [p for p in P if p["kind"] == "stakeholder"]
 ctrls = [p for p in P if p["kind"] == "control"]
-R = ["# " + D["site"]["title"], "", D["site"]["subtitle"] + ". One page per risk, control and stakeholder. Links between pages are found automatically.", "",
+R = ["# " + D["site"]["title"], "", *CONSTRUCTION, D["site"]["subtitle"] + ". One page per risk, control and stakeholder. Links between pages are found automatically.", "",
      "## Risk rating", "", "Rating = Likelihood (1–5) × Severity (1–5).", "", "| Rating | Level |", "|---|---|",
      *[f"| {a}–{b} | {n} |" for a, b, n in D["bands"]], "",
      "## Risk register (ranked)", "", "| Rank | Risk | L | S | Rating | Category |", "|---|---|---|---|---|---|",
@@ -132,6 +142,9 @@ for c in D["categories"]:
 R += ["## Stakeholders", "", ", ".join(md_link(p["id"], "") for p in stake), "",
       "## Controls", "", li(f"{md_link(c['id'], '')} ({sum(BY[q]['kind'] == 'risk' for q in back[c['id']])} risks)" for c in ctrls), "",
       "## Procedures", "", li(md_link(p["id"], "") for p in P if p["kind"] == "procedure"), ""]
+if STUB:
+    R += ["## Stubs", "", f"Pages under {STUB['minWords']} words or still marked \"{STUB['markers'][0]}\". They leave this list once expanded.", "",
+          li(md_link(p["id"], "") for p in sorted((p for p in P if is_stub(p)), key=lambda p: p["title"].lower())), ""]
 open(os.path.join(out, "README.md"), "w").write("\n".join(R))
 
 # ---------- html (links itself in the browser) ----------

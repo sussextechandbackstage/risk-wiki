@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Every piece of electrical kit, tool and ladder will be checked by the person using it before each use. This only takes a couple of minutes and is not skipped when time is short.
 
 ## Procedure

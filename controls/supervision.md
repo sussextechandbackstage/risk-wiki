@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [New members](../stakeholders/new-members.md), and [anyone](../stakeholders/anyone.md) using kit or tools for the first time, work under the supervision of a [committee member](../stakeholders/committee.md) until they are [signed off](../controls/tool-training-register-and-sign-out.md).
 
 ## Procedure

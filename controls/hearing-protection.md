@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Hearing protection is used at loud events, such as Liberation Live or other live music events, and wherever high levels of noise are present, such as during the use of high power tools.
 
 ## Procedure

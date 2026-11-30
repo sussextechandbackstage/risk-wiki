@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Backstage areas, stage edges and steps are kept visible during shows. STABS does not own working lights, glow tape or torches, so these come from the venue.
 
 ## Procedure

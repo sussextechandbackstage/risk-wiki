@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Kit and tools are used, charged, stored and maintained as the manufacturer instructs, using the manufacturer's parts, fluids and chargers.
 
 ## Procedure

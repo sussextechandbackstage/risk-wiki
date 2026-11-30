@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Every accident, near miss, incident or equipment fault is reported, no matter how small, so that [committee](../stakeholders/committee.md) can deal with it and stop it happening again.
 
 ## Procedure

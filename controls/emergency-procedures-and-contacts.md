@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Before every event or session, the [production lead](../stakeholders/production-lead.md) finds out what to do in an emergency at that venue and makes sure everyone working knows it. STABS does not hold [members](../stakeholders/society-members.md)' emergency contact details.
 
 ## Procedure

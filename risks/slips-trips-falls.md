@@ -2,6 +2,10 @@
 
 > Risk · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
+> This page is a stub. Its content is not finished yet. You can help by expanding it in wiki-data.json.
+
 **Category:** General safety · **Rank:** 85 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
 
 ## Who may be harmed

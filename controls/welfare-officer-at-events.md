@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 A [welfare officer](../stakeholders/welfare-officer.md) (or a welfare trained committee member) will be present at every event run by STABS, so that [anyone](../stakeholders/anyone.md) attending has someone to go to for support.
 
 ## Procedure

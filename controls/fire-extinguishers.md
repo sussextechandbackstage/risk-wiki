@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 STABS does not own any fire extinguishers, so it relies on the extinguishers provided by each venue.
 
 ## Procedure

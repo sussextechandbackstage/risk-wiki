@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 STABS does not have its own [first aiders](../stakeholders/first-aider.md) or first aid kit, so first aid at every event and session comes from the venue or the [SU](../stakeholders/students-union.md). The [production lead](../stakeholders/production-lead.md) makes sure everyone knows who this is before work starts.
 
 ## Procedure

@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [Anyone](../stakeholders/anyone.md) working at an event or session attended by STABS will follow manual handling guidelines and use safe lifting techniques.
 
 ## Procedure

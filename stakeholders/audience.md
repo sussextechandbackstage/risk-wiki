@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 People watching a show or event STABS is working on.
 
 **Involved in 29 of 87 risks** (may be harmed in 27, named in 5, through controls in 3).

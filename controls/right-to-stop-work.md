@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Any STABS member can refuse a task they [aren't trained](../controls/trained-members-only.md) for or think is unsafe, and the [committee](../stakeholders/committee.md) will back them. The STABS [production lead](../stakeholders/production-lead.md) can also pause or stop technical work at any time if safety steps are skipped.
 
 ## Procedure

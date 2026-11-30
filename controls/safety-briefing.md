@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Everyone working on an event - STABS crew and [anyone](../stakeholders/anyone.md) from the [group in collaboration](../stakeholders/groups-in-collaboration.md) who will be on stage, backstage or near STABS kit - gets a short safety briefing before they are given access.
 
 ## Procedure

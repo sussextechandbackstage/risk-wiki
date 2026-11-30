@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Looks after member wellbeing, is the contact for welfare and safeguarding concerns, and signposts support.
 
 **Involved in 11 of 87 risks** (may be harmed in 0, named in 6, through controls in 8).

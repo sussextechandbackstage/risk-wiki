@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Clearance zones are set up around any work that could hurt someone nearby - power tool use, rigging, work at height and large pieces of equipment. Zones are marked with any combination of hazard tape, barriers/signs and a verbal [warning](../controls/warning-attendees-in-advance.md), depending on the job and the space.
 
 ## Procedure

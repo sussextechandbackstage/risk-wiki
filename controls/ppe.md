@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 STABS provides protective equipment where possible. [Members](../stakeholders/society-members.md) are expected to bring their own safety boots, and [anyone](../stakeholders/anyone.md) without the right PPE for a task will not be given that task.
 
 ## Procedure

@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 STABS will keep a training register of who is signed off on which tool, and a sign-out sheet for every tool that leaves the store. Neither is in place yet, so setting them up is the first step.
 
 ## Procedure

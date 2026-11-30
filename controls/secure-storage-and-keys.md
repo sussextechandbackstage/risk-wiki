@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 The store and workshop are locked when unattended, with access only for [committee](../stakeholders/committee.md) and named [members](../stakeholders/society-members.md).
 
 ## Procedure

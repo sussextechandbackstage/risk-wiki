@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [Members](../stakeholders/society-members.md)' personal data, medical information and any photos or footage are kept on the [committee](../stakeholders/committee.md) shared drive, shared only with those who need them, and deleted when no longer needed, in line with UK GDPR and the Data Protection Act 2018. As a society of the [Students' Union](../stakeholders/students-union.md), STABS is also expected to follow the SU's own data protection policy.
 
 ## What counts as personal data

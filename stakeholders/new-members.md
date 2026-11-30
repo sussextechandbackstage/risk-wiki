@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [Members](../stakeholders/society-members.md) who have joined recently and are still being [trained](../controls/trained-members-only.md).
 
 **Involved in 13 of 87 risks** (may be harmed in 1, named in 1, through controls in 13).

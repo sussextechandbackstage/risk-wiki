@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Extension reels are used at almost every STABS event, and every one will be fully uncoiled before anything is plugged into it. When cable is left wound on the reel, the heat it makes when power flows has nowhere to go. The coils heat each other up, which can melt the insulation and start a [fire](../risks/fire.md) - even well below the reel's normal rating.
 
 ## Procedure

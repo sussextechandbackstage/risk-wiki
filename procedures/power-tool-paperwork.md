@@ -2,6 +2,8 @@
 
 > Procedure · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Every STABS power tool has a set of paperwork that shows it is safe to use and who is allowed to use it. Nobody uses a power tool unless its paperwork is in order.
 
 ## Paperwork for each tool

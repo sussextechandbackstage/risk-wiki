@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 All elected committee members, who are collectively responsible for [the society](../stakeholders/stabs-the-society.md)'s [risk assessment](../controls/specific-risk-assessment.md).
 
 **Involved in 54 of 87 risks** (may be harmed in 4, named in 16, through controls in 52).

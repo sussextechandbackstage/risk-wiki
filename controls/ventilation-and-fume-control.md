@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [Set building](../risks/set-building.md), painting and cutting usually take place in the STABS workshop, which does not have extraction. Ventilation is therefore provided by opening doors and windows, and dusty or fumy work is planned around this.
 
 ## Procedure

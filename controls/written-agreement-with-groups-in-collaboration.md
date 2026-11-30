@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Before STABS agrees to work with another group, both sides agree in writing by email, at least one week before the event.
 
 ## Procedure

@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Nobody works on stage, rigs, works at height, connects power or uses tools after drinking alcohol or taking drugs.
 
 ## Procedure

@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 No STABS member will use a tool, operate [lighting](../risks/lighting.md) or sound, rig, or work at height unless they have been explicitly trained for that task - either by a trained committee member or at a union/university approved training event.
 
 ## Procedure

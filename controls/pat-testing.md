@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 All STABS electrical equipment and powered tools are expected to be PAT tested annually by the [Students' Union](../stakeholders/students-union.md). Kit that has not been PAT tested (or whose test has run out) will not be used at any STABS event or session.
 
 ## Procedure

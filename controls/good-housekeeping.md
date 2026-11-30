@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Work areas, walkways and escape routes are kept tidy and clear throughout every event and session.
 
 ## Procedure

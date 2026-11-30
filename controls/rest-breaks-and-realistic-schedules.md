@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Long days, tech rehearsals and get-outs are planned with breaks, and finish by the venue's curfew.
 
 ## Procedure

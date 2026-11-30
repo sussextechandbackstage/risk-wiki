@@ -2,6 +2,8 @@
 
 > Procedure · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [All members](../stakeholders/society-members.md) follow the STABS code of conduct, in person and online. Breaches are handled through the [SU](../stakeholders/students-union.md)-aligned three-strike system, with clear rules for when a strike may be escalated.
 
 ## Procedure

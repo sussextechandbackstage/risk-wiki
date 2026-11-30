@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Allergen information is shared in advance for any food provided at STABS events and for any products put on skin, such as makeup at workshops.
 
 ## Procedure

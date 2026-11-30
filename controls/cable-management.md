@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Cables are run so that nobody can trip over them and so that they are not damaged.
 
 ## Procedure

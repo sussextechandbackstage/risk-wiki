@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 The named first-aid-[trained](../controls/trained-members-only.md) person at an event or session.
 
 **Involved in 8 of 87 risks** (may be harmed in 0, named in 1, through controls in 8).

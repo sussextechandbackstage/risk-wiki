@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [Anyone](../stakeholders/anyone.md) who is not a member or [performer](../stakeholders/performers.md), including people passing work areas.
 
 **Involved in 4 of 87 risks** (may be harmed in 3, named in 1, through controls in 0).

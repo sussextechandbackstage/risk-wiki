@@ -2,6 +2,8 @@
 
 > Procedure · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 STABS keeps an inventory of all society kit, so [committee](../stakeholders/committee.md) knows what we own, where it is, what it is worth and when it needs servicing or replacing. The inventory is also sent to the [SU](../stakeholders/students-union.md) with the [risk assessment](../controls/specific-risk-assessment.md) each year.
 
 ## What is recorded

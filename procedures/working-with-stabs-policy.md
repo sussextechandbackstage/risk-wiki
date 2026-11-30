@@ -2,6 +2,8 @@
 
 > Procedure · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 This policy sets out what any [group in collaboration](../stakeholders/groups-in-collaboration.md) agrees to when STABS provides tech for their show or event. It is sent to the group when they first ask STABS to work with them.
 
 ## What we ask of groups in collaboration

@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 All [attendees](../stakeholders/attendees.md) (STABS or otherwise) will be warned in advance about anything at an event that could affect their health or comfort, so they can decide whether to attend.
 
 ## Procedure

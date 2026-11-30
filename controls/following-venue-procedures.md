@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Any and all venue regulations will be followed - both for on-campus and off-campus events. Where the venue's rules are stricter than ours, the venue's rules apply.
 
 ## Procedure

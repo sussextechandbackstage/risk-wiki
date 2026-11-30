@@ -2,6 +2,8 @@
 
 > Procedure · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Health and safety is a standing item at every STABS committee meeting, so problems are picked up early and the [risk assessment](../controls/specific-risk-assessment.md) stays up to date.
 
 ## Health and safety agenda

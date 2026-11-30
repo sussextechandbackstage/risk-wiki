@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Leads [the society](../stakeholders/stabs-the-society.md) and the [committee](../stakeholders/committee.md). Often acts as [production lead](../stakeholders/production-lead.md).
 
 **Involved in 13 of 87 risks** (may be harmed in 0, named in 1, through controls in 13).

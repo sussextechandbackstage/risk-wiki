@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Any activity not covered by this risk assessment (i.e. effects, lasers, stunts, outreach, new kit or new venues) gets its own risk assessment before it goes ahead.
 
 ## Procedure

@@ -2,6 +2,8 @@
 
 > Stakeholder · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 The person in charge of STABS at an event or session (including workshops and [set building](../risks/set-building.md) sessions), agreed with [committee](../stakeholders/committee.md) - and with the organising group, if there is one - beforehand. Usually the [President](../stakeholders/president.md), [Welfare Officer](../stakeholders/welfare-officer.md) or [Head of Stage Management](../stakeholders/head-of-department.md).
 
 **Involved in 63 of 87 risks** (may be harmed in 0, named in 7, through controls in 63).

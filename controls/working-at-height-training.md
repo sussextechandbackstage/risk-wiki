@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 Nobody from STABS works at height (on ladders, tallescopes or towers) without the university working with heights training. STABS does not use powered access platforms (cherry pickers). [STABS members](../stakeholders/society-members.md) must not work at heights greater than 3 metres unless they have completed [SU](../stakeholders/students-union.md)-approved external training.
 
 ## Procedure

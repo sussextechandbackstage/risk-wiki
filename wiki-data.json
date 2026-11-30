@@ -2,7 +2,15 @@
  "site": {
   "title": "STABS Risk Wiki",
   "subtitle": "Sussex Tech and Backstage Society",
-  "logo": "logo.png"
+  "logo": "logo.png",
+  "underConstruction": "This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.",
+  "stub": {
+   "minWords": 100,
+   "markers": [
+    "To be added"
+   ],
+   "notice": "This page is a stub. Its content is not finished yet. You can help by expanding it in wiki-data.json."
+  }
  },
  "categories": [
   "General safety",

@@ -2,6 +2,8 @@
 
 > Control · [Back to index](../README.md)
 
+> **This wiki is under construction. Pages may be incomplete and may change before the risk assessment is finalised.**
+
 [Anyone](../stakeholders/anyone.md) can call a stop if they see something dangerous during a show - they do not need to be on [committee](../stakeholders/committee.md) or in STABS. The [production lead](../stakeholders/production-lead.md) then confirms the stop and tells the [audience](../stakeholders/audience.md).
 
 ## Procedure
