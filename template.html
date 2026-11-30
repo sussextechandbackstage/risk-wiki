@@ -1,0 +1,176 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>STABS Risk Wiki</title><style>
+body{margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;line-height:1.6;color:#202122;background:#f6f6f6}
+a{color:#3366cc;text-decoration:none}a:hover{text-decoration:underline}
+header{display:flex;align-items:center;gap:16px;padding:8px 20px;background:#fff;border-bottom:1px solid #a2a9b1}
+.logo{font-family:"Linux Libertine",Georgia,Times,serif;font-size:22px;color:#202122}.logo small{display:block;font-size:12px;color:#54595d;font-family:sans-serif}
+#q{flex:1;max-width:420px;padding:6px 10px;border:1px solid #a2a9b1;border-radius:2px;font-size:14px}
+.navlogo img{display:block;width:146px;height:146px;object-fit:contain;margin:-8px auto 8px}
+.wrap{display:flex}nav{width:170px;flex:none;padding:16px 12px;font-size:13px}nav h3{font-size:12px;color:#54595d;font-weight:normal;border-bottom:1px solid #c8ccd1;margin:16px 0 4px}
+nav ul{list-style:none;padding:0;margin:0}nav li{padding:3px 0}
+main{flex:1;min-width:0;background:#fff;border:1px solid #a7d7f9;border-right:0;padding:16px 28px 40px}
+h1{font-family:"Linux Libertine",Georgia,Times,serif;font-weight:normal;font-size:28px;border-bottom:1px solid #a2a9b1;margin:0 0 4px}
+h2{font-family:"Linux Libertine",Georgia,Times,serif;font-weight:normal;font-size:21px;border-bottom:1px solid #a2a9b1;margin:20px 0 6px}
+.tagline{font-size:12px;color:#54595d;margin-bottom:12px}
+.infobox{float:right;clear:right;width:290px;margin:0 0 12px 16px;background:#f8f9fa;border:1px solid #a2a9b1;font-size:13px;border-collapse:collapse}
+.infobox caption{font-weight:bold;font-size:15px;padding:6px;background:#eaecf0;border:1px solid #a2a9b1;border-bottom:0}
+.infobox th{text-align:left;vertical-align:top;padding:4px 6px;width:42%}.infobox td{padding:4px 6px}
+.toc{display:inline-block;background:#f8f9fa;border:1px solid #a2a9b1;padding:8px 14px;font-size:13px;margin:6px 0}.toc ol{margin:4px 0 0;padding-left:20px}
+.prevnext{clear:both;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-top:28px;padding-top:8px;border-top:1px solid #a2a9b1;font-size:14px}
+.catlinks{clear:both;margin-top:28px;border:1px solid #a2a9b1;background:#f8f9fa;padding:6px 10px;font-size:13px}
+.notice{border:1px solid #a2a9b1;border-left:10px solid #fc3;background:#fbfbfb;padding:8px 12px;margin:8px 0 12px}
+.badge{display:inline-block;font-size:12px;padding:0 6px;border-radius:2px;color:#fff;white-space:nowrap}
+.wikitable{border-collapse:collapse;background:#f8f9fa;border:1px solid #a2a9b1;font-size:14px}.wikitable th,.wikitable td{border:1px solid #a2a9b1;padding:4px 8px;text-align:left}.wikitable th{background:#eaecf0}
+.low{background:#14866d}.medium{background:#ac6600}.high{background:#d33}
+.tag{font-size:11px;color:#54595d}
+.welcome{background:#f1f8ff;border:1px solid #a7d7f9;padding:10px 16px;margin-bottom:12px}.welcome h1{border:0}
+.mpgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.mpbox{border:1px solid #a2a9b1;padding:4px 14px 10px;margin-bottom:12px}.mpbox h2{margin-top:6px;font-size:18px}.mpbox ul{padding-left:18px}
+@media (max-width:700px){nav{display:none}main{padding:12px 16px}.infobox{float:none;width:100%;margin:0 0 12px}}
+</style></head><body>
+<header><a class=logo href="#main"><span id=sitetitle></span><small id=sitesub></small></a>
+<input id=q list=titles placeholder="Search the risk wiki" aria-label="Search"><datalist id=titles></datalist></header>
+<div class=wrap><nav><a href="#main" class=navlogo><img id=logo alt="Society logo"></a>
+<ul><li><a href="#main">Main page</a></li><li><a href="#risk-register">Risk register</a></li><li><a href="#" id=rnd>Random risk</a></li></ul>
+<h3>Categories</h3><ul id=navcats></ul><h3>More</h3><ul><li><a href="#category-stakeholders">Stakeholders</a></li><li><a href="#category-controls">Controls</a></li></ul></nav>
+<main id=content></main></div>
+<script type="application/json" id=embedded>__DATA__</script>
+<script>
+// Everything below is built from the data at load time. No page lists its links: each risk is found by
+// its title, and each control and stakeholder by its title plus its aliases, wherever they appear in text.
+const slug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const titleRx = t => (/^\w/.test(t) ? '\\b' : '') + reEsc(t) + (/\w$/.test(t) ? '\\b' : '');
+
+function start(D) {
+  const band = n => D.bands.find(b => b[0] <= n && n <= b[1])[2];
+  const P = [];
+  for (const s of D.stakeholders) P.push({kind:'stakeholder', id:'stakeholder-' + slug(s.name), title:s.name, src:s, rx:[titleRx(s.name), ...s.aliases]});
+  for (const c of D.controls) P.push({kind:'control', id:slug(c.title), title:c.title, src:c, rx:[titleRx(c.title), ...c.aliases]});
+  for (const r of D.risks) P.push({kind:'risk', id:slug(r.title), title:r.title, src:r, rx:[titleRx(r.title)]});
+  P.forEach((p, i) => { p.order = i; p.crx = p.rx.map(x => new RegExp(x, 'gi')); });
+  const BY = Object.fromEntries(P.map(p => [p.id, p]));
+
+  function find(text) {   // non-overlapping mentions: earliest first, then longest, then priority
+    const ms = [];
+    for (const p of P) for (const x of p.crx) { x.lastIndex = 0; let m;
+      while ((m = x.exec(text || ''))) { if (!m[0]) { x.lastIndex++; continue; } ms.push([m.index, m[0].length, p.order, p.id]); } }
+    ms.sort((a, b) => a[0] - b[0] || b[1] - a[1] || a[2] - b[2]);
+    const out = []; let end = 0;
+    for (const [s, len, , id] of ms) if (s >= end) { out.push([s, s + len, id]); end = s + len; }
+    return out;
+  }
+  // text -> html with links; first mention of each page per article unless all=true
+  function link(text, selfId, seen, all = false) {
+    return String(text || '').split('\n\n').map(par => {
+      let h = '', pos = 0;
+      for (const [s, e, id] of find(par)) {
+        if (id === selfId || (seen.has(id) && !all)) continue;
+        h += esc(par.slice(pos, s)) + `<a href="#${id}">${esc(par.slice(s, e))}</a>`; pos = e; seen.add(id);
+      }
+      h += esc(par.slice(pos));
+      const items = (tag, rx) => `<${tag}>` + h.split('\n').map(l => '<li>' + l.replace(rx, '') + '</li>').join('') + `</${tag}>`;
+      return /^### /.test(par) ? '<h3>' + h.slice(4) + '</h3>' : /^\d+\. /.test(par) ? items('ol', /^\d+\. /) : /^- /.test(par) ? items('ul', /^- /) : '<p>' + h + '</p>';
+    }).join('');
+  }
+  const FIELDS = {risk:['hazard','who','controls','additional'], control:['text'], stakeholder:['description']};
+  const links = Object.fromEntries(P.map(p => [p.id, new Set(FIELDS[p.kind].flatMap(f => find(p.src[f]).map(m => m[2])).filter(id => id !== p.id))]));
+  const back = id => P.filter(q => links[q.id].has(id)).sort((a, b) => a.title.localeCompare(b.title));
+  const risks = P.filter(p => p.kind === 'risk'), ctrls = P.filter(p => p.kind === 'control'), stake = P.filter(p => p.kind === 'stakeholder');
+  const score = r => r.src.likelihood * r.src.severity;
+  const RANKED = [...risks].sort((a, b) => score(b) - score(a) || b.src.severity - a.src.severity || a.title.localeCompare(b.title));
+  const rank = Object.fromEntries(RANKED.map((r, i) => [r.id, i + 1]));
+  function involvement(sid) {
+    const has = (t, id) => find(t).some(m => m[2] === id);
+    const harmed = risks.filter(r => has(r.src.who, sid));
+    const named = risks.filter(r => ['hazard','controls','additional'].some(f => has(r.src[f], sid)));
+    const via = risks.filter(r => [...links[r.id]].some(c => BY[c].kind === 'control' && links[c].has(sid)));
+    return {harmed, named, via, all: risks.filter(r => harmed.includes(r) || named.includes(r) || via.includes(r))};
+  }
+
+  const a = id => `<a href="#${id}">${esc(BY[id].title)}</a>`;
+  const ul = xs => '<ul>' + xs.map(x => `<li>${x}</li>`).join('') + '</ul>';
+  const badgeN = n => `<span class="badge ${band(n).split('/')[0].toLowerCase()}">${n} – ${band(n)}</span>`;
+  const badge = r => badgeN(r.likelihood * r.severity);
+  const catId = c => 'category-' + slug(c);
+  const box = (cap, rows) => `<table class=infobox><caption>${esc(cap)}</caption>` + rows.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('') + '</table>';
+  const toc = secs => (secs.length > 2 ? '<div class=toc><b>Contents</b><ol>' + secs.map(([h]) => `<li>${esc(h)}</li>`).join('') + '</ol></div>' : '') + secs.map(([h, b]) => `<h2>${esc(h)}</h2>${b}`).join('');
+  const art = (id, title, body, cats = []) => `<article id="${id}" hidden><h1>${esc(title)}</h1><div class=tagline>From the ${esc(D.site.title)}</div>${body}` +
+    (cats.length ? `<div class=catlinks><b>Categories</b>: ${cats.map(c => `<a href="#${catId(c)}">${esc(c)}</a>`).join(' | ')}</div>` : '') + '</article>';
+  const nav = (xs, id) => { const i = xs.findIndex(x => x.id === id), p = xs[i - 1], n = xs[i + 1];
+    return '<div class=prevnext>' + (p ? `<a href="#${p.id}">← ${esc(p.title)}</a>` : '<span></span>') + (n ? `<a href="#${n.id}">${esc(n.title)} →</a>` : '') + '</div>'; };
+  const ratingRows = s => [['Risk rating', badge(s)], ['Likelihood', `${s.likelihood} – ${D.likelihood[s.likelihood]}`], ['Severity', `${s.severity} – ${D.severity[s.severity]}`]];
+
+  const A = [];
+  for (const r of risks) {
+    const s = r.src, seen = new Set();
+    const lead = `<p><b>${esc(r.title)}</b> is a risk in the <a href="#${catId(s.category)}">${esc(s.category.toLowerCase())}</a> category of the STABS risk assessment.</p>`;
+    const secs = [];
+    if (s.hazard) secs.push(['Hazard', link(s.hazard, r.id, seen)]);
+    secs.push(['Who may be harmed', link(s.who, r.id, new Set(), true)], ['Controls', link(s.controls, r.id, seen)]);
+    if (s.additional) secs.push(['Additional controls', link(s.additional, r.id, seen)]);
+    const see = [...links[r.id]].filter(id => BY[id].kind !== 'stakeholder');
+    if (see.length) secs.push(['See also', ul(see.map(a))]);
+    const wl = back(r.id); if (wl.length) secs.push(['What links here', ul(wl.map(q => a(q.id)))]);
+    A.push(art(r.id, r.title, box(r.title, [['Category', `<a href="#${catId(s.category)}">${esc(s.category)}</a>`], ...ratingRows(s).slice(0, 1),
+      ['Rank', `<a href="#risk-register">${rank[r.id]} of ${risks.length}</a>`], ...ratingRows(s).slice(1),
+      ['Year implemented', esc(s.implemented)], ['Last modified', esc(s.modified)]]) + lead + toc(secs) + nav(RANKED, r.id), [s.category]));
+  }
+  for (const c of ctrls) {
+    const used = back(c.id).filter(q => q.kind === 'risk'), other = back(c.id).filter(q => q.kind !== 'risk');
+    const seen = new Set(), [intro, ...parts] = c.src.text.split(/^## /m);   // "## Heading" lines in the text become sections
+    const secs = parts.map(p => { const i = p.indexOf('\n'); return [p.slice(0, i).trim(), link(p.slice(i + 1).trim(), c.id, seen)]; });
+    secs.push([`Used by ${used.length} risks`, ul(used.map(q => `${a(q.id)} ${badge(q.src)}`))]);
+    if (other.length) secs.push(['Also referenced in', ul(other.map(q => a(q.id)))]);
+    A.push(art(c.id, c.title, box(c.title, [['Type', 'Control'], ['Used by', `${used.length} risks`]]) + link(intro.trim(), c.id, seen) + toc(secs) + nav(ctrls, c.id), ['Controls']));
+  }
+  for (const s of stake) {
+    const v = involvement(s.id), tags = r => [v.harmed.includes(r) && 'may be harmed', v.named.includes(r) && 'named', v.via.includes(r) && 'through controls'].filter(Boolean).join(', ');
+    const secs = [];
+    if (v.all.length) secs.push([`Involved in ${v.all.length} risks`, ul(v.all.sort((x, y) => x.title.localeCompare(y.title)).map(r => `${a(r.id)} ${badge(r.src)} <span class=tag>(${tags(r)})</span>`))]);
+    const wl = back(s.id).filter(q => q.kind === 'control'); if (wl.length) secs.push(['Controls that refer to them', ul(wl.map(q => a(q.id)))]);
+    A.push(art(s.id, s.title, box(s.title, [['Type', 'Stakeholder'], ['Involved in', `${v.all.length} of ${risks.length} risks`], ['May be harmed', `${v.harmed.length} risks`],
+      ['Named in', `${v.named.length} risks`], ['Through controls', `${v.via.length} risks`]]) +
+      `<p><b>${esc(s.title)}</b> is a stakeholder in the STABS risk assessment.</p>` + link(s.src.description, s.id, new Set()) + toc(secs) + nav(stake, s.id), ['Stakeholders']));
+  }
+  for (const d of D.deprecated) {   // hidden: reachable by address only, never linked to
+    const id = slug(d.title), seen = new Set();
+    const secs = [['Who may be harmed', link(d.who, null, new Set(), true)], ['Controls', link(d.controls, null, seen)], ['Additional controls', link(d.additional, null, seen)]];
+    A.push(art(id, d.title, `<div class=notice>This entry is deprecated. It was part of the ${esc(d.implemented)} risk assessment and was removed in ${esc(d.deprecated)}. It is kept for reference only.</div>` +
+      box(d.title, [['Status', '<b>Deprecated</b>'], ['Category', esc(d.category)], ...ratingRows(d), ['Year implemented', esc(d.implemented)], ['Last modified', esc(d.modified)], ['Deprecated', esc(d.deprecated)]]) + toc(secs), ['Deprecated']));
+  }
+  const byTitle = xs => [...xs].sort((x, y) => x.title.localeCompare(y.title));
+  for (const c of D.categories) A.push(art(catId(c), 'Category: ' + c, ul(byTitle(risks.filter(r => r.src.category === c)).map(r => `${a(r.id)} ${badge(r.src)}`))));
+  A.push(art('category-controls', 'Category: Controls', ul(byTitle(ctrls).map(c => a(c.id)))));
+  A.push(art('category-stakeholders', 'Category: Stakeholders', '<p>Every person or group the risk assessment refers to.</p><p>' + stake.map(s => a(s.id)).join(', ') + '</p>'));
+  A.push(art('category-deprecated', 'Category: Deprecated', '<p>Hidden category. These entries were removed from the risk assessment and are kept for reference only.</p>' + ul(D.deprecated.map(d => `<a href="#${slug(d.title)}">${esc(d.title)}</a>`))));
+  const count = b => risks.filter(r => band(score(r)) === b).length;
+  A.push(art('risk-register', 'Risk register', `<p>All ${risks.length} risks ranked by rating (likelihood × severity), highest first. Ties are broken by severity. ${count('High/intolerable')} high, ${count('Medium')} medium and ${count('Low')} low.</p>` +
+    '<table class=wikitable><tr><th>Rank</th><th>Risk</th><th>L</th><th>S</th><th>Rating</th><th>Category</th></tr>' +
+    RANKED.map(r => `<tr><td>${rank[r.id]}</td><td>${a(r.id)}</td><td>${r.src.likelihood}</td><td>${r.src.severity}</td><td>${badge(r.src)}</td><td><a href="#${catId(r.src.category)}">${esc(r.src.category)}</a></td></tr>`).join('') + '</table>'));
+  const used = c => back(c.id).filter(q => q.kind === 'risk').length;
+  A.push(`<article id="main" hidden><div class=welcome><h1>Welcome to the ${esc(D.site.title)}</h1><p>The risk assessment of the ${esc(D.site.subtitle)}. ${risks.length} risks, ${ctrls.length} controls and ${stake.length} stakeholders.</p></div>` +
+    `<div class=mpbox><h2>How ratings work</h2><p>Rating = Likelihood (1–5) × Severity (1–5).</p><p>${D.bands.map(([x, y, n]) => `<span class="badge ${n.split('/')[0].toLowerCase()}">${x}–${y} ${esc(n)}</span>`).join(' ')}</p>` +
+    `<p><b><a href="#risk-register">See all ${risks.length} risks ranked →</a></b> ${count('High/intolerable')} high, ${count('Medium')} medium, ${count('Low')} low.</p></div><div class=mpgrid>` +
+    D.categories.map(c => `<div class=mpbox><h2>${esc(c)}</h2>` + ul(byTitle(risks.filter(r => r.src.category === c)).map(r => `${a(r.id)} ${badge(r.src)}`)) + '</div>').join('') +
+    '<div class=mpbox><h2>Stakeholders</h2>' + ul(stake.map(s => a(s.id))) + '</div>' +
+    '<div class=mpbox><h2>Controls</h2>' + ul([...ctrls].sort((x, y) => used(y) - used(x)).map(c => `${a(c.id)} <small>(${used(c)} risks)</small>`)) + '</div></div></article>');
+
+  document.getElementById('content').innerHTML = A.join('');
+  document.getElementById('sitetitle').textContent = D.site.title;
+  document.getElementById('sitesub').textContent = D.site.subtitle;
+  document.getElementById('logo').src = D.site.logo;
+  document.getElementById('navcats').innerHTML = D.categories.map(c => `<li><a href="#${catId(c)}">${esc(c)}</a></li>`).join('');
+  document.getElementById('titles').innerHTML = P.map(p => `<option value="${esc(p.title)}">`).join('');
+  const show = () => { const el = document.getElementById(location.hash.slice(1)) || document.getElementById('main');
+    document.querySelectorAll('article').forEach(x => x.hidden = x !== el); scrollTo(0, 0); document.title = el.querySelector('h1').textContent + ' – ' + D.site.title; };
+  addEventListener('hashchange', show); show();
+  const q = document.getElementById('q');
+  q.addEventListener('change', () => { const v = q.value.trim().toLowerCase();
+    const p = P.find(p => p.title.toLowerCase() === v) || P.find(p => p.title.toLowerCase().includes(v)); if (p) { location.hash = p.id; q.value = ''; } });
+  document.getElementById('rnd').onclick = e => { e.preventDefault(); location.hash = risks[Math.floor(Math.random() * risks.length)].id; };
+}
+// Served over http: read wiki-data.json so edits show on reload. Opened as a file: use the copy built into this page.
+fetch('wiki-data.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject()).catch(() => JSON.parse(document.getElementById('embedded').textContent)).then(start);
+</script></body></html>
