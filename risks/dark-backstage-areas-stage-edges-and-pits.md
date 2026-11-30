@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 14 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 13 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Falls and trips in the dark backstage and from stage edges, trapdoors and pits.

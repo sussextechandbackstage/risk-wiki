@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Technical · **Rank:** 73 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Technical · **Rank:** 72 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Loads falling or moving from chain hoists and flying or counterweight systems.
@@ -23,4 +23,4 @@ Only if you ever use them. Otherwise state that you don't.
 _None._
 
 ---
-← [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md) · [Pyrotechnics, naked flames and candles on stage](../risks/pyrotechnics-naked-flames-and-candles-on-stage.md) →
+← [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md) · [Lifts and access towers](../risks/lifts-and-access-towers.md) →

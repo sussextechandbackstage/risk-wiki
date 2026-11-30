@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Society Activities · **Rank:** 48 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Society Activities · **Rank:** 47 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [New members](../stakeholders/new-members.md) making mistakes with kit they don't know yet, or being [trained](../controls/trained-members-only.md) by someone who isn't competent themselves.

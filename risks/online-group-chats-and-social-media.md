@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Society Activities · **Rank:** 51 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Society Activities · **Rank:** 50 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Harassment, exclusion or inappropriate content in society group chats and on social media.

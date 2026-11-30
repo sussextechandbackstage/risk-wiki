@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 17 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 16 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 The [group in collaboration](../stakeholders/groups-in-collaboration.md) hasn't [assessed](../controls/specific-risk-assessment.md) its own activity, so hazards it brings ([performers](../stakeholders/performers.md), props, crowds) are not controlled.

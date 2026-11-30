@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Events and venues · **Rank:** 24 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Events and venues · **Rank:** 23 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Weather and wind on temporary structures, and rain near electrics.

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 66 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 65 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [Members of groups in collaboration](../stakeholders/groups-in-collaboration.md) treating the [briefing](../controls/safety-briefing.md) as trivial and not knowing exits, [restricted areas](../controls/clearance-and-exclusion-zones.md) or effects in use.

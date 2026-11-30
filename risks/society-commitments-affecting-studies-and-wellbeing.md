@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Society Activities · **Rank:** 70 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Society Activities · **Rank:** 69 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [Members](../stakeholders/society-members.md) and [committee](../stakeholders/committee.md) taking on too much alongside their degree, leading to stress and burnout.

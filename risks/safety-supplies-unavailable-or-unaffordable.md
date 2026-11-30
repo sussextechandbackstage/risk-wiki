@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 54 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 53 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Gaffer tape, [glow tape](../controls/backstage-and-working-lights.md), [PPE](../controls/ppe.md) or [first aid](../controls/first-aid.md) supplies running out or costing too much, so cables go [untaped](../controls/cable-management.md), edges go unmarked and [members](../stakeholders/society-members.md) work without protection.

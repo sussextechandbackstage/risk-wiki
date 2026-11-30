@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 36 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 35 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 STABS being blamed or held liable when an unsafe decision by a [group in collaboration](../stakeholders/groups-in-collaboration.md) causes harm or damage.

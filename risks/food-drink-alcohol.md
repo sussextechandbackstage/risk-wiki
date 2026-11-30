@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Events and venues · **Rank:** 43 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
+**Category:** Events and venues · **Rank:** 42 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
 
 ## Who may be harmed
 [society comittee members](../stakeholders/committee.md), [attendees](../stakeholders/attendees.md), [society members](../stakeholders/society-members.md)

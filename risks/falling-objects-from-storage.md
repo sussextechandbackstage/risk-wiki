@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 40 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 39 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Kit, flight cases and set pieces falling from shelves and stacks in the store room.

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Technical · **Rank:** 19 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Technical · **Rank:** 18 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Charging radio mic and comms batteries is a [fire](../risks/fire.md) risk.

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Society Activities · **Rank:** 41 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Society Activities · **Rank:** 40 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Broken or unsafe kit going back on the shelf and being used again because nobody recorded the fault.

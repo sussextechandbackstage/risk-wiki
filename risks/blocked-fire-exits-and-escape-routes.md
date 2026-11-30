@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 12 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 11 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Flight cases, set pieces and cable runs left in corridors and exits, and [fire](../risks/fire.md) doors propped open during get-ins, slow down an [evacuation](../controls/emergency-procedures-and-contacts.md).

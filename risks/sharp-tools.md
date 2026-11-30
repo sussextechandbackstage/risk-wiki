@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Tools & Workshop · **Rank:** 69 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Tools & Workshop · **Rank:** 68 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Cuts from Stanley knives and staple guns, which aren't power tools so the [Usage of Tools](../risks/usage-of-tools.md) row doesn't really cover them.

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 11 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 10 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [Groups in collaboration](../stakeholders/groups-in-collaboration.md) asking [STABS members](../stakeholders/society-members.md) to "just quickly" rig, climb or wire something they [aren't trained](../controls/trained-members-only.md) for.

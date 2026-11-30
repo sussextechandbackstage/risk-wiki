@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Events and venues · **Rank:** 47 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Events and venues · **Rank:** 46 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 The existing incident row only covers [SU](../stakeholders/students-union.md)-run venues.

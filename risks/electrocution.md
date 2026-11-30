@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 39 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 38 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
 
 ## Who may be harmed
 [Society Members](../stakeholders/society-members.md)

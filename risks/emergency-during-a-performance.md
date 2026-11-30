@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Events and venues · **Rank:** 15 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Events and venues · **Rank:** 14 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 An emergency or failure during a show.

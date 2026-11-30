@@ -4,7 +4,7 @@
 
 Everyone who is a member of STABS.
 
-**Involved in 85 of 87 risks** (may be harmed in 81, named in 21, through controls in 45).
+**Involved in 85 of 87 risks** (may be harmed in 81, named in 22, through controls in 45).
 
 ## Involved in
 - [Accessibility of sessions and spaces](../risks/accessibility-of-sessions-and-spaces.md)

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Society Activities · **Rank:** 63 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Society Activities · **Rank:** 62 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Loss or damage of expensive equipment. This is a financial risk, not an injury one, but SUs often ask for it.

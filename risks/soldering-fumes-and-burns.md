@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Tools & Workshop · **Rank:** 71 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Tools & Workshop · **Rank:** 70 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 A tech society makes up its own cables, so soldering gets its own entry.

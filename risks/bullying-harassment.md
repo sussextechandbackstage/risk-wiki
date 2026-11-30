@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Welfare · **Rank:** 13 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
+**Category:** Welfare · **Rank:** 12 of 87 · **Year implemented:** 2024/25 · **Last modified:** 2026/27
 
 ## Who may be harmed
 [All members](../stakeholders/society-members.md), [attendees](../stakeholders/attendees.md)

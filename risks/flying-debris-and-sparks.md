@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Tools & Workshop · **Rank:** 6 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Tools & Workshop · **Rank:** 5 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Eye injuries from debris, and [fire](../risks/fire.md) from grinder sparks.

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Technical · **Rank:** 2 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Technical · **Rank:** 1 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 3-phase and 32A/63A supplies.
@@ -23,4 +23,4 @@ RCD protection, and a named [competent person](../controls/trained-members-only.
 - [Untrained members of groups in collaboration handling kit or working at height](../risks/untrained-members-of-groups-in-collaboration-handling-kit-or-working-at-height.md)
 
 ---
-← [Lifts and access towers](../risks/lifts-and-access-towers.md) · [Rigging and overhead loads](../risks/rigging-and-overhead-loads.md) →
+[Rigging and overhead loads](../risks/rigging-and-overhead-loads.md) →

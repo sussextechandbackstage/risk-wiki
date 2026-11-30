@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 68 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 67 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Folding staging, deck legs, truss, and closing flight cases.

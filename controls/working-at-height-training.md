@@ -2,12 +2,12 @@
 
 > Control · [Back to index](../README.md)
 
-Nobody from STABS works at height (on ladders, tallescopes or towers) without the university working with heights training. STABS does not use powered access platforms (cherry pickers).
+Nobody from STABS works at height (on ladders, tallescopes or towers) without the university working with heights training. STABS does not use powered access platforms (cherry pickers). [STABS members](../stakeholders/society-members.md) must not work at heights greater than 3 metres unless they have completed [SU](../stakeholders/students-union.md)-approved external training.
 
 ## Procedure
 
 1. Any member who will be [working at height](../risks/working-at-height.md) will attend the university working with heights training before their first activity at height.
-2. [Members](../stakeholders/society-members.md) who will use tallescopes or scaffold towers will be shown how to put up and use that equipment by a [trained committee member](../controls/trained-members-only.md) before using it.
+2. Members who will use tallescopes or scaffold towers will be shown how to put up and use that equipment by a [trained committee member](../controls/trained-members-only.md) before using it.
 3. Training is recorded on the [training register](../controls/tool-training-register-and-sign-out.md), including the date and when it runs out.
 4. Before work at height starts, the [production lead](../stakeholders/production-lead.md) checks that the person is trained, the equipment has been checked and the area underneath has been cleared.
 5. Ladders are used in line with general usage guidelines - three points of contact and no overreaching. The ladder will be footed by a second person when it is tall or on uneven ground.

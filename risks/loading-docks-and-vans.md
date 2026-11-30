@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Events and venues · **Rank:** 20 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Events and venues · **Rank:** 19 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Reversing vehicles, and moving flight cases down stairs and ramps.

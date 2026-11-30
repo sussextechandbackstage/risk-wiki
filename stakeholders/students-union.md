@@ -4,7 +4,7 @@
 
 The Students' Union, including the SU events team and union staff. Sets the policies STABS follows.
 
-**Involved in 39 of 87 risks** (may be harmed in 0, named in 20, through controls in 32).
+**Involved in 40 of 87 risks** (may be harmed in 0, named in 21, through controls in 33).
 
 ## Involved in
 - [Blame and liability after an unsafe act by a group in collaboration](../risks/blame-and-liability-after-an-unsafe-act-by-a-group-in-collaboration.md)
@@ -23,6 +23,7 @@ The Students' Union, including the SU events team and union staff. Sets the poli
 - [Incidents at off-campus venues](../risks/incidents-at-off-campus-venues.md)
 - [Inducting and training new members](../risks/inducting-and-training-new-members.md)
 - [Lending kit to other societies or members](../risks/lending-kit-to-other-societies-or-members.md)
+- [Lifts and access towers](../risks/lifts-and-access-towers.md)
 - [Loss of safety knowledge at committee handover](../risks/loss-of-safety-knowledge-at-committee-handover.md)
 - [Lost keys and uncontrolled store access](../risks/lost-keys-and-uncontrolled-store-access.md)
 - [Member data breach](../risks/member-data-breach.md)
@@ -66,6 +67,7 @@ The Students' Union, including the SU events team and union staff. Sets the poli
 - [Incident and fault reporting](../controls/incident-and-fault-reporting.md)
 - [Incident During an Event at an SU ran venue](../risks/incident-during-an-event-at-an-su-ran-venue.md)
 - [Incidents at off-campus venues](../risks/incidents-at-off-campus-venues.md)
+- [Lifts and access towers](../risks/lifts-and-access-towers.md)
 - [Loss of safety knowledge at committee handover](../risks/loss-of-safety-knowledge-at-committee-handover.md)
 - [Lost keys and uncontrolled store access](../risks/lost-keys-and-uncontrolled-store-access.md)
 - [Mishandling society money](../risks/mishandling-society-money.md)
@@ -80,6 +82,7 @@ The Students' Union, including the SU events team and union staff. Sets the poli
 - [Usage of Tools](../risks/usage-of-tools.md)
 - [Violence or aggression from the public](../risks/violence-or-aggression-from-the-public.md)
 - [Welfare officer at events](../controls/welfare-officer-at-events.md)
+- [Working at height training](../controls/working-at-height-training.md)
 
 ---
 ← [Groups in Collaboration](../stakeholders/groups-in-collaboration.md) · [Venue Staff](../stakeholders/venue-staff.md) →

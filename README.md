@@ -16,79 +16,79 @@ Rating = Likelihood (1–5) × Severity (1–5).
 
 | Rank | Risk | L | S | Rating | Category |
 |---|---|---|---|---|---|
-| 1 | [Lifts and access towers](risks/lifts-and-access-towers.md) | 2 | 5 | 10 (High/intolerable) | Technical |
-| 2 | [Power distribution](risks/power-distribution.md) | 2 | 5 | 10 (High/intolerable) | Technical |
-| 3 | [Rigging and overhead loads](risks/rigging-and-overhead-loads.md) | 2 | 5 | 10 (High/intolerable) | Technical |
-| 4 | [Saw cuts and kickback](risks/saw-cuts-and-kickback.md) | 2 | 5 | 10 (High/intolerable) | Tools & Workshop |
-| 5 | [Dust and hazardous substances](risks/dust-and-hazardous-substances.md) | 3 | 3 | 9 (High/intolerable) | Tools & Workshop |
-| 6 | [Flying debris and sparks](risks/flying-debris-and-sparks.md) | 3 | 3 | 9 (High/intolerable) | Tools & Workshop |
-| 7 | [Group in collaboration plugs in unchecked electrical kit](risks/group-in-collaboration-plugs-in-unchecked-electrical-kit.md) | 3 | 3 | 9 (High/intolerable) | Collaboration |
-| 8 | [Late nights, lone working and fatigue](risks/late-nights-lone-working-and-fatigue.md) | 3 | 3 | 9 (High/intolerable) | Welfare |
-| 9 | [Noise Levels](risks/noise-levels.md) | 3 | 3 | 9 (High/intolerable) | Technical |
-| 10 | [Rushed get-ins from late arrivals or unrealistic schedules](risks/rushed-get-ins-from-late-arrivals-or-unrealistic-schedules.md) | 3 | 3 | 9 (High/intolerable) | Collaboration |
-| 11 | [STABS members pressured beyond their training](risks/stabs-members-pressured-beyond-their-training.md) | 3 | 3 | 9 (High/intolerable) | Collaboration |
-| 12 | [Blocked fire exits and escape routes](risks/blocked-fire-exits-and-escape-routes.md) | 2 | 4 | 8 (Medium) | General safety |
-| 13 | [Bullying/Harassment](risks/bullying-harassment.md) | 2 | 4 | 8 (Medium) | Welfare |
-| 14 | [Dark backstage areas, stage edges and pits](risks/dark-backstage-areas-stage-edges-and-pits.md) | 2 | 4 | 8 (Medium) | General safety |
-| 15 | [Emergency during a performance](risks/emergency-during-a-performance.md) | 2 | 4 | 8 (Medium) | Events and venues |
-| 16 | [Entanglement](risks/entanglement.md) | 2 | 4 | 8 (Medium) | Tools & Workshop |
-| 17 | [Group in collaboration has no risk assessment](risks/group-in-collaboration-has-no-risk-assessment.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 18 | [Group in collaboration overrides safety calls under time pressure](risks/group-in-collaboration-overrides-safety-calls-under-time-pressure.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 19 | [Lithium batteries](risks/lithium-batteries.md) | 2 | 4 | 8 (Medium) | Technical |
-| 20 | [Loading docks and vans](risks/loading-docks-and-vans.md) | 2 | 4 | 8 (Medium) | Events and venues |
-| 21 | [Medical conditions triggered at events](risks/medical-conditions-triggered-at-events.md) | 2 | 4 | 8 (Medium) | Welfare |
-| 22 | [Members of groups in collaboration drinking while working](risks/members-of-groups-in-collaboration-drinking-while-working.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 23 | [Nail guns, staple guns and compressors](risks/nail-guns-staple-guns-and-compressors.md) | 2 | 4 | 8 (Medium) | Tools & Workshop |
-| 24 | [Outdoor events](risks/outdoor-events.md) | 2 | 4 | 8 (Medium) | Events and venues |
-| 25 | [Overcrowding on stage, backstage or in the venue](risks/overcrowding-on-stage-backstage-or-in-the-venue.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 26 | [Safety of Marginalised Groups](risks/safety-of-marginalised-groups.md) | 2 | 4 | 8 (Medium) | Welfare |
-| 27 | [Scenery stability](risks/scenery-stability.md) | 2 | 4 | 8 (Medium) | Tools & Workshop |
-| 28 | [Strobes and lasers](risks/strobes-and-lasers.md) | 2 | 4 | 8 (Medium) | Technical |
-| 29 | [Transport](risks/transport.md) | 2 | 4 | 8 (Medium) | Events and venues |
-| 30 | [Unassessed stunts, stage combat or physical performance](risks/unassessed-stunts-stage-combat-or-physical-performance.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 31 | [Undeclared effects, props or substances brought on the day](risks/undeclared-effects-props-or-substances-brought-on-the-day.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 32 | [Untrained members of groups in collaboration handling kit or working at height](risks/untrained-members-of-groups-in-collaboration-handling-kit-or-working-at-height.md) | 2 | 4 | 8 (Medium) | Collaboration |
-| 33 | [Violence or aggression from the public](risks/violence-or-aggression-from-the-public.md) | 2 | 4 | 8 (Medium) | General safety |
-| 34 | [Working at height](risks/working-at-height.md) | 2 | 4 | 8 (Medium) | Technical |
-| 35 | [Accessibility of sessions and spaces](risks/accessibility-of-sessions-and-spaces.md) | 2 | 3 | 6 (Medium) | Society Activities |
-| 36 | [Blame and liability after an unsafe act by a group in collaboration](risks/blame-and-liability-after-an-unsafe-act-by-a-group-in-collaboration.md) | 2 | 3 | 6 (Medium) | Collaboration |
-| 37 | [Bystanders hit during tool use](risks/bystanders-hit-during-tool-use.md) | 2 | 3 | 6 (Medium) | Tools & Workshop |
-| 38 | [Confined or awkward spaces](risks/confined-or-awkward-spaces.md) | 2 | 3 | 6 (Medium) | General safety |
-| 39 | [Electrocution](risks/electrocution.md) | 2 | 3 | 6 (Medium) | General safety |
-| 40 | [Falling objects from storage](risks/falling-objects-from-storage.md) | 2 | 3 | 6 (Medium) | General safety |
-| 41 | [Faulty kit left in use](risks/faulty-kit-left-in-use.md) | 2 | 3 | 6 (Medium) | Society Activities |
-| 42 | [Fire](risks/fire.md) | 2 | 3 | 6 (Medium) | General safety |
-| 43 | [Food, drink & alcohol](risks/food-drink-alcohol.md) | 2 | 3 | 6 (Medium) | Events and venues |
-| 44 | [Haze, smoke and fog machines](risks/haze-smoke-and-fog-machines.md) | 2 | 3 | 6 (Medium) | Technical |
-| 45 | [Hiring kit from outside companies](risks/hiring-kit-from-outside-companies.md) | 2 | 3 | 6 (Medium) | Society Activities |
-| 46 | [Incident During an Event at an SU ran venue](risks/incident-during-an-event-at-an-su-ran-venue.md) | 2 | 3 | 6 (Medium) | Events and venues |
-| 47 | [Incidents at off-campus venues](risks/incidents-at-off-campus-venues.md) | 2 | 3 | 6 (Medium) | Events and venues |
-| 48 | [Inducting and training new members](risks/inducting-and-training-new-members.md) | 2 | 3 | 6 (Medium) | Society Activities |
-| 49 | [Lighting](risks/lighting.md) | 2 | 3 | 6 (Medium) | Technical |
-| 50 | [Member data breach](risks/member-data-breach.md) | 2 | 3 | 6 (Medium) | Society Activities |
-| 51 | [Online group chats and social media](risks/online-group-chats-and-social-media.md) | 2 | 3 | 6 (Medium) | Society Activities |
-| 52 | [Power cut or blackout during an event](risks/power-cut-or-blackout-during-an-event.md) | 2 | 3 | 6 (Medium) | General safety |
-| 53 | [Product allergies](risks/product-allergies.md) | 2 | 3 | 6 (Medium) | General safety |
-| 54 | [Safety supplies unavailable or unaffordable](risks/safety-supplies-unavailable-or-unaffordable.md) | 2 | 3 | 6 (Medium) | General safety |
-| 55 | [Tool starting during blade or bit changes](risks/tool-starting-during-blade-or-bit-changes.md) | 2 | 3 | 6 (Medium) | Tools & Workshop |
-| 56 | [Unauthorised access to backstage and workshops](risks/unauthorised-access-to-backstage-and-workshops.md) | 2 | 3 | 6 (Medium) | General safety |
-| 57 | [Burns from hot tools](risks/burns-from-hot-tools.md) | 3 | 2 | 6 (Medium) | Tools & Workshop |
-| 58 | [Conflict with groups in collaboration over safety decisions](risks/conflict-with-groups-in-collaboration-over-safety-decisions.md) | 3 | 2 | 6 (Medium) | Collaboration |
-| 59 | [Filming and photographing people without consent](risks/filming-and-photographing-people-without-consent.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 60 | [Heavy Lifting](risks/heavy-lifting.md) | 3 | 2 | 6 (Medium) | General safety |
-| 61 | [Hot surfaces and burns](risks/hot-surfaces-and-burns.md) | 3 | 2 | 6 (Medium) | Technical |
-| 62 | [In-ear and headset volume](risks/in-ear-and-headset-volume.md) | 3 | 2 | 6 (Medium) | Technical |
-| 63 | [Kit theft and damage](risks/kit-theft-and-damage.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 64 | [Lending kit to other societies or members](risks/lending-kit-to-other-societies-or-members.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 65 | [Loss of safety knowledge at committee handover](risks/loss-of-safety-knowledge-at-committee-handover.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 66 | [Members of groups in collaboration skipping the safety briefing](risks/members-of-groups-in-collaboration-skipping-the-safety-briefing.md) | 3 | 2 | 6 (Medium) | Collaboration |
-| 67 | [Members' own tools and equipment](risks/members-own-tools-and-equipment.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 68 | [Pinch and crush points](risks/pinch-and-crush-points.md) | 3 | 2 | 6 (Medium) | General safety |
-| 69 | [Sharp tools](risks/sharp-tools.md) | 3 | 2 | 6 (Medium) | Tools & Workshop |
-| 70 | [Society commitments affecting studies and wellbeing](risks/society-commitments-affecting-studies-and-wellbeing.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 71 | [Soldering fumes and burns](risks/soldering-fumes-and-burns.md) | 3 | 2 | 6 (Medium) | Tools & Workshop |
-| 72 | [Unclear responsibilities when working with other societies](risks/unclear-responsibilities-when-working-with-other-societies.md) | 3 | 2 | 6 (Medium) | Society Activities |
-| 73 | [Chain hoists and flying systems](risks/chain-hoists-and-flying-systems.md) | 1 | 5 | 5 (Medium) | Technical |
+| 1 | [Power distribution](risks/power-distribution.md) | 2 | 5 | 10 (High/intolerable) | Technical |
+| 2 | [Rigging and overhead loads](risks/rigging-and-overhead-loads.md) | 2 | 5 | 10 (High/intolerable) | Technical |
+| 3 | [Saw cuts and kickback](risks/saw-cuts-and-kickback.md) | 2 | 5 | 10 (High/intolerable) | Tools & Workshop |
+| 4 | [Dust and hazardous substances](risks/dust-and-hazardous-substances.md) | 3 | 3 | 9 (High/intolerable) | Tools & Workshop |
+| 5 | [Flying debris and sparks](risks/flying-debris-and-sparks.md) | 3 | 3 | 9 (High/intolerable) | Tools & Workshop |
+| 6 | [Group in collaboration plugs in unchecked electrical kit](risks/group-in-collaboration-plugs-in-unchecked-electrical-kit.md) | 3 | 3 | 9 (High/intolerable) | Collaboration |
+| 7 | [Late nights, lone working and fatigue](risks/late-nights-lone-working-and-fatigue.md) | 3 | 3 | 9 (High/intolerable) | Welfare |
+| 8 | [Noise Levels](risks/noise-levels.md) | 3 | 3 | 9 (High/intolerable) | Technical |
+| 9 | [Rushed get-ins from late arrivals or unrealistic schedules](risks/rushed-get-ins-from-late-arrivals-or-unrealistic-schedules.md) | 3 | 3 | 9 (High/intolerable) | Collaboration |
+| 10 | [STABS members pressured beyond their training](risks/stabs-members-pressured-beyond-their-training.md) | 3 | 3 | 9 (High/intolerable) | Collaboration |
+| 11 | [Blocked fire exits and escape routes](risks/blocked-fire-exits-and-escape-routes.md) | 2 | 4 | 8 (Medium) | General safety |
+| 12 | [Bullying/Harassment](risks/bullying-harassment.md) | 2 | 4 | 8 (Medium) | Welfare |
+| 13 | [Dark backstage areas, stage edges and pits](risks/dark-backstage-areas-stage-edges-and-pits.md) | 2 | 4 | 8 (Medium) | General safety |
+| 14 | [Emergency during a performance](risks/emergency-during-a-performance.md) | 2 | 4 | 8 (Medium) | Events and venues |
+| 15 | [Entanglement](risks/entanglement.md) | 2 | 4 | 8 (Medium) | Tools & Workshop |
+| 16 | [Group in collaboration has no risk assessment](risks/group-in-collaboration-has-no-risk-assessment.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 17 | [Group in collaboration overrides safety calls under time pressure](risks/group-in-collaboration-overrides-safety-calls-under-time-pressure.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 18 | [Lithium batteries](risks/lithium-batteries.md) | 2 | 4 | 8 (Medium) | Technical |
+| 19 | [Loading docks and vans](risks/loading-docks-and-vans.md) | 2 | 4 | 8 (Medium) | Events and venues |
+| 20 | [Medical conditions triggered at events](risks/medical-conditions-triggered-at-events.md) | 2 | 4 | 8 (Medium) | Welfare |
+| 21 | [Members of groups in collaboration drinking while working](risks/members-of-groups-in-collaboration-drinking-while-working.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 22 | [Nail guns, staple guns and compressors](risks/nail-guns-staple-guns-and-compressors.md) | 2 | 4 | 8 (Medium) | Tools & Workshop |
+| 23 | [Outdoor events](risks/outdoor-events.md) | 2 | 4 | 8 (Medium) | Events and venues |
+| 24 | [Overcrowding on stage, backstage or in the venue](risks/overcrowding-on-stage-backstage-or-in-the-venue.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 25 | [Safety of Marginalised Groups](risks/safety-of-marginalised-groups.md) | 2 | 4 | 8 (Medium) | Welfare |
+| 26 | [Scenery stability](risks/scenery-stability.md) | 2 | 4 | 8 (Medium) | Tools & Workshop |
+| 27 | [Strobes and lasers](risks/strobes-and-lasers.md) | 2 | 4 | 8 (Medium) | Technical |
+| 28 | [Transport](risks/transport.md) | 2 | 4 | 8 (Medium) | Events and venues |
+| 29 | [Unassessed stunts, stage combat or physical performance](risks/unassessed-stunts-stage-combat-or-physical-performance.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 30 | [Undeclared effects, props or substances brought on the day](risks/undeclared-effects-props-or-substances-brought-on-the-day.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 31 | [Untrained members of groups in collaboration handling kit or working at height](risks/untrained-members-of-groups-in-collaboration-handling-kit-or-working-at-height.md) | 2 | 4 | 8 (Medium) | Collaboration |
+| 32 | [Violence or aggression from the public](risks/violence-or-aggression-from-the-public.md) | 2 | 4 | 8 (Medium) | General safety |
+| 33 | [Working at height](risks/working-at-height.md) | 2 | 4 | 8 (Medium) | Technical |
+| 34 | [Accessibility of sessions and spaces](risks/accessibility-of-sessions-and-spaces.md) | 2 | 3 | 6 (Medium) | Society Activities |
+| 35 | [Blame and liability after an unsafe act by a group in collaboration](risks/blame-and-liability-after-an-unsafe-act-by-a-group-in-collaboration.md) | 2 | 3 | 6 (Medium) | Collaboration |
+| 36 | [Bystanders hit during tool use](risks/bystanders-hit-during-tool-use.md) | 2 | 3 | 6 (Medium) | Tools & Workshop |
+| 37 | [Confined or awkward spaces](risks/confined-or-awkward-spaces.md) | 2 | 3 | 6 (Medium) | General safety |
+| 38 | [Electrocution](risks/electrocution.md) | 2 | 3 | 6 (Medium) | General safety |
+| 39 | [Falling objects from storage](risks/falling-objects-from-storage.md) | 2 | 3 | 6 (Medium) | General safety |
+| 40 | [Faulty kit left in use](risks/faulty-kit-left-in-use.md) | 2 | 3 | 6 (Medium) | Society Activities |
+| 41 | [Fire](risks/fire.md) | 2 | 3 | 6 (Medium) | General safety |
+| 42 | [Food, drink & alcohol](risks/food-drink-alcohol.md) | 2 | 3 | 6 (Medium) | Events and venues |
+| 43 | [Haze, smoke and fog machines](risks/haze-smoke-and-fog-machines.md) | 2 | 3 | 6 (Medium) | Technical |
+| 44 | [Hiring kit from outside companies](risks/hiring-kit-from-outside-companies.md) | 2 | 3 | 6 (Medium) | Society Activities |
+| 45 | [Incident During an Event at an SU ran venue](risks/incident-during-an-event-at-an-su-ran-venue.md) | 2 | 3 | 6 (Medium) | Events and venues |
+| 46 | [Incidents at off-campus venues](risks/incidents-at-off-campus-venues.md) | 2 | 3 | 6 (Medium) | Events and venues |
+| 47 | [Inducting and training new members](risks/inducting-and-training-new-members.md) | 2 | 3 | 6 (Medium) | Society Activities |
+| 48 | [Lighting](risks/lighting.md) | 2 | 3 | 6 (Medium) | Technical |
+| 49 | [Member data breach](risks/member-data-breach.md) | 2 | 3 | 6 (Medium) | Society Activities |
+| 50 | [Online group chats and social media](risks/online-group-chats-and-social-media.md) | 2 | 3 | 6 (Medium) | Society Activities |
+| 51 | [Power cut or blackout during an event](risks/power-cut-or-blackout-during-an-event.md) | 2 | 3 | 6 (Medium) | General safety |
+| 52 | [Product allergies](risks/product-allergies.md) | 2 | 3 | 6 (Medium) | General safety |
+| 53 | [Safety supplies unavailable or unaffordable](risks/safety-supplies-unavailable-or-unaffordable.md) | 2 | 3 | 6 (Medium) | General safety |
+| 54 | [Tool starting during blade or bit changes](risks/tool-starting-during-blade-or-bit-changes.md) | 2 | 3 | 6 (Medium) | Tools & Workshop |
+| 55 | [Unauthorised access to backstage and workshops](risks/unauthorised-access-to-backstage-and-workshops.md) | 2 | 3 | 6 (Medium) | General safety |
+| 56 | [Burns from hot tools](risks/burns-from-hot-tools.md) | 3 | 2 | 6 (Medium) | Tools & Workshop |
+| 57 | [Conflict with groups in collaboration over safety decisions](risks/conflict-with-groups-in-collaboration-over-safety-decisions.md) | 3 | 2 | 6 (Medium) | Collaboration |
+| 58 | [Filming and photographing people without consent](risks/filming-and-photographing-people-without-consent.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 59 | [Heavy Lifting](risks/heavy-lifting.md) | 3 | 2 | 6 (Medium) | General safety |
+| 60 | [Hot surfaces and burns](risks/hot-surfaces-and-burns.md) | 3 | 2 | 6 (Medium) | Technical |
+| 61 | [In-ear and headset volume](risks/in-ear-and-headset-volume.md) | 3 | 2 | 6 (Medium) | Technical |
+| 62 | [Kit theft and damage](risks/kit-theft-and-damage.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 63 | [Lending kit to other societies or members](risks/lending-kit-to-other-societies-or-members.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 64 | [Loss of safety knowledge at committee handover](risks/loss-of-safety-knowledge-at-committee-handover.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 65 | [Members of groups in collaboration skipping the safety briefing](risks/members-of-groups-in-collaboration-skipping-the-safety-briefing.md) | 3 | 2 | 6 (Medium) | Collaboration |
+| 66 | [Members' own tools and equipment](risks/members-own-tools-and-equipment.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 67 | [Pinch and crush points](risks/pinch-and-crush-points.md) | 3 | 2 | 6 (Medium) | General safety |
+| 68 | [Sharp tools](risks/sharp-tools.md) | 3 | 2 | 6 (Medium) | Tools & Workshop |
+| 69 | [Society commitments affecting studies and wellbeing](risks/society-commitments-affecting-studies-and-wellbeing.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 70 | [Soldering fumes and burns](risks/soldering-fumes-and-burns.md) | 3 | 2 | 6 (Medium) | Tools & Workshop |
+| 71 | [Unclear responsibilities when working with other societies](risks/unclear-responsibilities-when-working-with-other-societies.md) | 3 | 2 | 6 (Medium) | Society Activities |
+| 72 | [Chain hoists and flying systems](risks/chain-hoists-and-flying-systems.md) | 1 | 5 | 5 (Medium) | Technical |
+| 73 | [Lifts and access towers](risks/lifts-and-access-towers.md) | 1 | 5 | 5 (Medium) | Technical |
 | 74 | [Pyrotechnics, naked flames and candles on stage](risks/pyrotechnics-naked-flames-and-candles-on-stage.md) | 1 | 5 | 5 (Medium) | Technical |
 | 75 | [Security threats and suspicious items](risks/security-threats-and-suspicious-items.md) | 1 | 5 | 5 (Medium) | General safety |
 | 76 | [Under-18s at sessions or events](risks/under-18s-at-sessions-or-events.md) | 1 | 4 | 4 (Low) | Society Activities |
@@ -133,7 +133,7 @@ Rating = Likelihood (1–5) × Severity (1–5).
 - [Haze, smoke and fog machines](risks/haze-smoke-and-fog-machines.md) – 6 (Medium)
 - [Hot surfaces and burns](risks/hot-surfaces-and-burns.md) – 6 (Medium)
 - [In-ear and headset volume](risks/in-ear-and-headset-volume.md) – 6 (Medium)
-- [Lifts and access towers](risks/lifts-and-access-towers.md) – 10 (High/intolerable)
+- [Lifts and access towers](risks/lifts-and-access-towers.md) – 5 (Medium)
 - [Lighting](risks/lighting.md) – 6 (Medium)
 - [Lithium batteries](risks/lithium-batteries.md) – 8 (Medium)
 - [Noise Levels](risks/noise-levels.md) – 9 (High/intolerable)

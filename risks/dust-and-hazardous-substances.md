@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Tools & Workshop · **Rank:** 5 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Tools & Workshop · **Rank:** 4 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 MDF dust is a carcinogen. Spray paint, solvents and glues fall under COSHH, the hazardous substances regulations.

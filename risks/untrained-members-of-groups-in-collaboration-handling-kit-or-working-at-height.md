@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 32 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 31 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Enthusiastic [members of groups in collaboration](../stakeholders/groups-in-collaboration.md) helping themselves to ladders, cables, lights or the desk without training.

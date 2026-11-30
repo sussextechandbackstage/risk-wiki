@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Technical · **Rank:** 61 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Technical · **Rank:** 60 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Tungsten lanterns get hot during focusing and gel changes.

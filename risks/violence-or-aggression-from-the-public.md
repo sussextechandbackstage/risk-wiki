@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** General safety · **Rank:** 33 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** General safety · **Rank:** 32 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Crew working gigs and shows dealing with [drunk](../controls/no-alcohol-while-working.md) or aggressive [audience](../stakeholders/audience.md) [members](../stakeholders/society-members.md).

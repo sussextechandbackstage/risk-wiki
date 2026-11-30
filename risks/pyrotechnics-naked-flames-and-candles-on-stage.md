@@ -23,4 +23,4 @@ Either [assess](../controls/specific-risk-assessment.md) them or write explicitl
 _None._
 
 ---
-← [Chain hoists and flying systems](../risks/chain-hoists-and-flying-systems.md) · [Security threats and suspicious items](../risks/security-threats-and-suspicious-items.md) →
+← [Lifts and access towers](../risks/lifts-and-access-towers.md) · [Security threats and suspicious items](../risks/security-threats-and-suspicious-items.md) →

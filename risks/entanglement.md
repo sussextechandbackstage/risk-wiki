@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Tools & Workshop · **Rank:** 16 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Tools & Workshop · **Rank:** 15 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Clothing, hair or jewellery caught in rotating tools.

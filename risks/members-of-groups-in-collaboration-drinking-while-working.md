@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 22 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 21 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [Performers](../stakeholders/performers.md) or crew from [groups in collaboration](../stakeholders/groups-in-collaboration.md) drinking during get-ins or before going on stage, near kit and at height.

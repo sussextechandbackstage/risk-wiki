@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Technical · **Rank:** 28 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Technical · **Rank:** 27 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Flashing lights can trigger epileptic seizures in the [audience](../stakeholders/audience.md) as well as [members](../stakeholders/society-members.md).

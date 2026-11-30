@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 18 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 17 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 "The show must go on" pressure leads [groups in collaboration](../stakeholders/groups-in-collaboration.md) to skip checks, ignore a stop call or ask STABS to cut corners.

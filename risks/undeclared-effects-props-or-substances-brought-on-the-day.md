@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Collaboration · **Rank:** 31 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Collaboration · **Rank:** 30 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [Groups in collaboration](../stakeholders/groups-in-collaboration.md) turning up with confetti cannons, smoke machines, candles, water or prop weapons nobody has [assessed](../controls/specific-risk-assessment.md).

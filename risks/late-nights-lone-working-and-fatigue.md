@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Welfare · **Rank:** 8 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Welfare · **Rank:** 7 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 Get-outs run late, so getting home safely afterwards is a risk, along with burnout during show weeks.

@@ -2,7 +2,7 @@
 
 > Risk · [Back to index](../README.md)
 
-**Category:** Welfare · **Rank:** 21 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
+**Category:** Welfare · **Rank:** 20 of 87 · **Year implemented:** 2026/27 · **Last modified:** 2026/27
 
 ## Hazard
 [Members](../stakeholders/society-members.md)' existing medical conditions being triggered or made worse at events.
