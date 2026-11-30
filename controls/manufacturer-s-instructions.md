@@ -28,6 +28,7 @@ Lithium batteries (in radio mics, LED fixtures, power tools and phones) can catc
 If the instructions cannot be found online, the kit is not used until a [trained committee member](../controls/trained-members-only.md) has checked how to use it safely.
 
 ## What links here
+- [Power tool paperwork](../procedures/power-tool-paperwork.md)
 - [Pre-use equipment checks](../controls/pre-use-equipment-checks.md)
 - [Usage of Tools](../risks/usage-of-tools.md)
 

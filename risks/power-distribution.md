@@ -20,6 +20,7 @@ RCD protection, and a named [competent person](../controls/trained-members-only.
 | 2 = Unlikely | 5 = Catastrophic, Fatality, disablement | **10 (High/intolerable)** |
 
 ## What links here
+- [Inventory](../procedures/inventory.md)
 - [Untrained members of groups in collaboration handling kit or working at height](../risks/untrained-members-of-groups-in-collaboration-handling-kit-or-working-at-height.md)
 
 ---

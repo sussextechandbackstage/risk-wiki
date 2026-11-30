@@ -19,6 +19,7 @@ The same rules apply to [anyone](../stakeholders/anyone.md) from a group in coll
 - [Members of groups in collaboration drinking while working](../risks/members-of-groups-in-collaboration-drinking-while-working.md)
 - [Tool training register and sign-out](../controls/tool-training-register-and-sign-out.md)
 - [Violence or aggression from the public](../risks/violence-or-aggression-from-the-public.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Rest breaks and realistic schedules](../controls/rest-breaks-and-realistic-schedules.md) · [Data protection](../controls/data-protection.md) →

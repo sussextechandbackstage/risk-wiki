@@ -10,6 +10,7 @@ Manages [the society](../stakeholders/stabs-the-society.md)'s money and approves
 - [Mishandling society money](../risks/mishandling-society-money.md)
 
 ## What links here
+- [Inventory](../procedures/inventory.md)
 - [Mishandling society money](../risks/mishandling-society-money.md)
 
 ---

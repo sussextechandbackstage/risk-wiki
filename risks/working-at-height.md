@@ -28,6 +28,7 @@ Provide training for working at heights and ensure safety equipment is in good c
 - [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md)
 - [Welfare officer at events](../controls/welfare-officer-at-events.md)
 - [Working at height training](../controls/working-at-height-training.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 - [Written agreement with groups in collaboration](../controls/written-agreement-with-groups-in-collaboration.md)
 
 ---

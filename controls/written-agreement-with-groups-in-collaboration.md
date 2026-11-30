@@ -18,6 +18,7 @@ Anything not in the agreement does not happen on the day. If the agreement is no
 
 ## What links here
 - [Blame and liability after an unsafe act by a group in collaboration](../risks/blame-and-liability-after-an-unsafe-act-by-a-group-in-collaboration.md)
+- [Committee meetings](../procedures/committee-meetings.md)
 - [Conflict with groups in collaboration over safety decisions](../risks/conflict-with-groups-in-collaboration-over-safety-decisions.md)
 - [Group in collaboration overrides safety calls under time pressure](../risks/group-in-collaboration-overrides-safety-calls-under-time-pressure.md)
 - [Group in collaboration plugs in unchecked electrical kit](../risks/group-in-collaboration-plugs-in-unchecked-electrical-kit.md)
@@ -25,6 +26,7 @@ Anything not in the agreement does not happen on the day. If the agreement is no
 - [Trained members only](../controls/trained-members-only.md)
 - [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md)
 - [Undeclared effects, props or substances brought on the day](../risks/undeclared-effects-props-or-substances-brought-on-the-day.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Show stop procedure](../controls/show-stop-procedure.md) · [Right to stop work](../controls/right-to-stop-work.md) →

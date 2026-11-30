@@ -48,6 +48,7 @@ This is not a punishment - it is there so that nobody carries on with a task the
 - [Welfare officer at events](../controls/welfare-officer-at-events.md)
 - [Working at height](../risks/working-at-height.md)
 - [Working at height training](../controls/working-at-height-training.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Production lead at every event](../controls/production-lead-at-every-event.md) · [Tool training register and sign-out](../controls/tool-training-register-and-sign-out.md) →

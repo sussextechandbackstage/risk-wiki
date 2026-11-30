@@ -11,7 +11,7 @@ Harassment, exclusion or inappropriate content in society group chats and on soc
 [All members](../stakeholders/society-members.md)
 
 ## Controls
-The [code of conduct](../controls/code-of-conduct.md) applies online as well as in person. [Committee](../stakeholders/committee.md) moderates society group chats. [Members](../stakeholders/society-members.md) can [report](../controls/incident-and-fault-reporting.md) problems to the [Welfare Officer](../stakeholders/welfare-officer.md) or through the [SU](../stakeholders/students-union.md).
+The [code of conduct](../procedures/code-of-conduct.md) applies online as well as in person. [Committee](../stakeholders/committee.md) moderates society group chats. [Members](../stakeholders/society-members.md) can [report](../controls/incident-and-fault-reporting.md) problems to the [Welfare Officer](../stakeholders/welfare-officer.md) or through the [SU](../stakeholders/students-union.md).
 
 ## Risk rating
 

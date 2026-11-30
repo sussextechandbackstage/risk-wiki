@@ -2,7 +2,7 @@
 
 > Control · [Back to index](../README.md)
 
-The [Students' Union](../stakeholders/students-union.md)'s online complaints and reporting form (https://sussexstudent.com/report) is for serious cases only. Most issues are dealt with by [committee](../stakeholders/committee.md) through the [code of conduct](../controls/code-of-conduct.md) and [incident and fault reporting](../controls/incident-and-fault-reporting.md), and never need to reach the SU.
+The [Students' Union](../stakeholders/students-union.md)'s online complaints and reporting form (https://sussexstudent.com/report) is for serious cases only. Most issues are dealt with by [committee](../stakeholders/committee.md) through the [code of conduct](../procedures/code-of-conduct.md) and [incident and fault reporting](../controls/incident-and-fault-reporting.md), and never need to reach the SU.
 
 ## When it is used
 
@@ -30,7 +30,8 @@ The Welfare Officer can help [anyone](../stakeholders/anyone.md) who is unsure w
 
 ## What links here
 - [Blame and liability after an unsafe act by a group in collaboration](../risks/blame-and-liability-after-an-unsafe-act-by-a-group-in-collaboration.md)
-- [Code of conduct](../controls/code-of-conduct.md)
+- [Code of Conduct](../procedures/code-of-conduct.md)
+- [Committee meetings](../procedures/committee-meetings.md)
 - [Incident and fault reporting](../controls/incident-and-fault-reporting.md)
 
 ---

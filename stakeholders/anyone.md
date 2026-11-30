@@ -86,6 +86,7 @@ Anyone present, whatever their role, including people not on the list above.
 - [Warning attendees in advance](../controls/warning-attendees-in-advance.md)
 - [Welfare officer at events](../controls/welfare-officer-at-events.md)
 - [Working at height training](../controls/working-at-height-training.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Campus Security](../stakeholders/campus-security.md) · [STABS (the society)](../stakeholders/stabs-the-society.md) →

@@ -59,6 +59,7 @@ Other societies and groups STABS works with on shows and events.
 - [Blocked fire exits and escape routes](../risks/blocked-fire-exits-and-escape-routes.md)
 - [Broken glass](../risks/broken-glass.md)
 - [Chain hoists and flying systems](../risks/chain-hoists-and-flying-systems.md)
+- [Committee meetings](../procedures/committee-meetings.md)
 - [Emergency during a performance](../risks/emergency-during-a-performance.md)
 - [Event Organiser](../stakeholders/event-organiser.md)
 - [Fire](../risks/fire.md)
@@ -94,6 +95,7 @@ Other societies and groups STABS works with on shows and events.
 - [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md)
 - [Undeclared effects, props or substances brought on the day](../risks/undeclared-effects-props-or-substances-brought-on-the-day.md)
 - [Untrained members of groups in collaboration handling kit or working at height](../risks/untrained-members-of-groups-in-collaboration-handling-kit-or-working-at-height.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 - [Written agreement with groups in collaboration](../controls/written-agreement-with-groups-in-collaboration.md)
 
 ---

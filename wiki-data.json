@@ -522,16 +522,6 @@
    ]
   },
   {
-   "title": "Code of conduct",
-   "text": "All members follow the STABS code of conduct, in person and online. Breaches are handled through the SU-aligned three-strike system, with clear rules for when a strike may be escalated.\n\n## Procedure\n\n1. Any breach is reported to the Welfare Officer, who deals with it first.\n2. If the breach is serious, it is reported to the SU through the SU reporting form before any action is taken.\n3. The Welfare Officer speaks to the people involved and decides what happens next, including whether a strike is given.\n4. If the Welfare Officer cannot resolve it, or is involved themselves, it goes to the President as a last resort.\n\n## Serious breaches\n\nSerious breaches may skip straight to a higher strike, in line with the escalation rules.",
-   "aliases": [
-    "\\bcode of conduct\\b",
-    "\\bthree strike\\b",
-    "\\banti-(bullying|discrimination)\\b",
-    "\\binclusivity\\b"
-   ]
-  },
-  {
    "title": "Specific risk assessment",
    "text": "Any activity not covered by this risk assessment (i.e. effects, lasers, stunts, outreach, new kit or new venues) gets its own risk assessment before it goes ahead.\n\n## Procedure\n\n1. The production lead (or the Head of Department for that area) writes the risk assessment.\n2. It is sent to the SU events team for approval.\n3. Once approved, it is shared with everyone working on the activity.\n4. Any controls in it are followed on the day.\n\n## If it is not approved\n\nIf the risk assessment has not been approved by the SU before the event, the activity does not go ahead.",
    "aliases": [
@@ -1668,6 +1658,47 @@
    "implemented": "2024/25",
    "modified": "2024/25",
    "deprecated": "2026/27"
+  }
+ ],
+ "procedures": [
+  {
+   "title": "Inventory",
+   "aliases": [
+    "\\binventory\\b",
+    "\\bequipment list\\b"
+   ],
+   "text": "STABS keeps an inventory of all society kit, so committee knows what we own, where it is, what it is worth and when it needs servicing or replacing. The inventory is also sent to the SU with the risk assessment each year.\n\n## What is recorded\n\n- Item make and model (big, important or expensive items listed separately; consumables can be grouped)\n- Identification, such as colours and serial numbers, especially for safety-critical items\n- Current value (the RRP for items under 3 years old)\n- Quantity and total value\n- Date purchased, or a rough age if unknown\n- Storage location, condition, servicing schedule and life expectancy\n\n## Procedure\n\n1. Each Head of Department keeps their department's entries up to date.\n2. New kit is added when it arrives, before it is first used. The Treasurer adds the purchase value.\n3. Kit that is broken, lost or thrown away is updated or removed, and the reason noted.\n4. Kit going out on loan is noted against its entry until it comes back.\n5. The full inventory is checked against the store at the start of each term, and reviewed at a committee meeting.\n6. The updated inventory is sent to the SU with the risk assessment each year.\n\n## Last recorded inventory (2024/25)\n\nFrom the 2024/25 SU inventory form. All kit was stored in the Props Cupboard. Total value £10,205.\n\n- Void Infinite 8 Mk2 amplifier - 1 × £500 = £500\n- PKN amplifiers - 3 × £400 = £1,200\n- Behringer DCX2496 digital signal processor - 1 × £200 = £200\n- 32A power distribution unit - 1 × £300 = £300\n- 16A to 32A adapter - 1 × £20 = £20\n- 13A to 16A adapter - 1 × £20 = £20\n- ASSRX18 subwoofers - 4 × £600 = £2,400\n- USB218 bass cabinets - 2 × £275 = £550\n- Martin Audio H3 full range cabinets - 2 × £700 = £1,400\n- Portable scaffold DJ stand - 1 × £100 = £100\n- Allen & Heath MixWizard mixing desk - 1 × £220 = £220\n- Pioneer XDJ-1000 Mk2 digital CDJs - 2 × £700 = £1,400\n- Pioneer DJM-750 DJ mixer - 1 × £500 = £500\n- Technics 1200 Mk2 turntables - 2 × £500 = £1,000\n- Cooling fan - 1 × £75 = £75\n- Assorted XLR and Speakon audio cables - 1 × £160 = £160\n- Cardboard decor (handmade, including psychedelic frogs) - 1 × £0 = £0\n- Handheld circular saw and blades - 1 × £60 = £60\n- Alto Professional iPA legacy music system - 1 × £100 = £100"
+  },
+  {
+   "title": "Power tool paperwork",
+   "aliases": [
+    "\\bpower tool paperwork\\b"
+   ],
+   "text": "Every STABS power tool has a set of paperwork that shows it is safe to use and who is allowed to use it. Nobody uses a power tool unless its paperwork is in order.\n\n## Paperwork for each tool\n\n1. Inventory entry - make, model, serial number, date purchased and storage location.\n2. PAT testing record - the date of the last test and when the next one is due.\n3. Manufacturer's manual - kept with the tool or saved digitally, following the manufacturer's instructions for use, blades and maintenance.\n4. Training register - who is signed off on the tool, by whom and when.\n5. Sign-out sheet - who has the tool, when and where it is being used.\n6. Fault log - any faults, repairs and \"Do not use\" labels.\n7. Safety data sheets - for any paints, glues, solvents or flame retardant used with the tool.\n\n## Procedure\n\n1. When a new power tool arrives, its inventory entry, manual and PAT testing record are set up before it is used.\n2. The Head of Department responsible for the tool keeps its paperwork up to date.\n3. All paperwork is kept in SU-approved shared storage that committee can access.\n4. Power tool paperwork is checked at a committee meeting each term, and any gaps are fixed before the tool is used again.\n5. If a tool is thrown away, its paperwork is kept until the end of the academic year, then removed."
+  },
+  {
+   "title": "Committee meetings",
+   "aliases": [
+    "\\bcommittee meetings?\\b"
+   ],
+   "text": "Health and safety is a standing item at every STABS committee meeting, so problems are picked up early and the risk assessment stays up to date.\n\n## Health and safety agenda\n\n1. Incidents, near misses and faults since the last meeting, from the incident and fault reporting and any SU reporting form submissions.\n2. Upcoming events - whether each has a production lead, a written agreement with any group in collaboration, and a specific risk assessment if needed.\n3. Training - who needs training or refresher training, and updates to the training register.\n4. Kit - changes to the inventory, PAT testing dates, faulty kit and power tool paperwork.\n5. Welfare - any concerns raised with the Welfare Officer, without naming people unless needed.\n6. Risk assessment - any risks to add, change or remove in this wiki.\n\n## Procedure\n\n1. The President makes sure health and safety is on the agenda for every committee meeting.\n2. Minutes record what was discussed, what was decided and who will do each action, and are kept in SU-approved shared storage.\n3. Actions are checked at the next committee meeting.\n4. Once a term, committee reviews the whole risk assessment, inventory and training register.\n5. At handover, the outgoing committee goes through this agenda with the new committee."
+  },
+  {
+   "title": "Code of Conduct",
+   "text": "All members follow the STABS code of conduct, in person and online. Breaches are handled through the SU-aligned three-strike system, with clear rules for when a strike may be escalated.\n\n## Procedure\n\n1. Any breach is reported to the Welfare Officer, who deals with it first.\n2. If the breach is serious, it is reported to the SU through the SU reporting form before any action is taken.\n3. The Welfare Officer speaks to the people involved and decides what happens next, including whether a strike is given.\n4. If the Welfare Officer cannot resolve it, or is involved themselves, it goes to the President as a last resort.\n\n## Serious breaches\n\nSerious breaches may skip straight to a higher strike, in line with the escalation rules.",
+   "aliases": [
+    "\\bcode of conduct\\b",
+    "\\bthree strike\\b",
+    "\\banti-(bullying|discrimination)\\b",
+    "\\binclusivity\\b"
+   ]
+  },
+  {
+   "title": "Working with STABS Policy",
+   "aliases": [
+    "\\bworking with STABS\\b"
+   ],
+   "text": "This policy sets out what any group in collaboration agrees to when STABS provides tech for their show or event. It is sent to the group when they first ask STABS to work with them.\n\n## What we ask of groups in collaboration\n\n1. Ask STABS early, and confirm a written agreement by email at least one week before the event.\n2. Share your own risk assessment for your activity, including any stunts, stage combat or physical performance.\n3. Declare all effects, props and substances in advance. Anything undeclared is not used on the day.\n4. Name a production lead from your group as the contact on the day.\n5. Make sure everyone from your group who will be on stage, backstage or near STABS kit attends the safety briefing.\n6. Only bring electrical kit that has been PAT tested, and declare it in advance.\n7. Leave rigging, power, working at height and STABS kit to trained STABS members.\n8. No alcohol while working, for anyone on stage, backstage or handling kit.\n9. Stick to the agreed schedule and capacity.\n\n## What STABS agrees to\n\n1. Provide trained crew and a STABS production lead for the event.\n2. Run the safety briefing and keep STABS kit safe and PAT tested.\n3. Tell the group straight away about anything that affects the event.\n\n## Right to stop work\n\nBy working with STABS, the group in collaboration accepts the right to stop work. The STABS production lead has the final say on technical safety, and any STABS member can refuse a task they think is unsafe."
   }
  ]
 }

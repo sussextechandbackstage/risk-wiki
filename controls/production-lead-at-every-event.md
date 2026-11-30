@@ -19,6 +19,7 @@ The production lead can [pause or stop](../controls/right-to-stop-work.md) techn
 ## What links here
 - [Incident During an Event at an SU ran venue](../risks/incident-during-an-event-at-an-su-ran-venue.md)
 - [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Pre-use equipment checks](../controls/pre-use-equipment-checks.md) · [Trained members only](../controls/trained-members-only.md) →

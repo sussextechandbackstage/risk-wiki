@@ -30,6 +30,7 @@ The group in collaboration agrees to this in the [written agreement](../controls
 - [STABS members pressured beyond their training](../risks/stabs-members-pressured-beyond-their-training.md)
 - [Trained members only](../controls/trained-members-only.md)
 - [Unassessed stunts, stage combat or physical performance](../risks/unassessed-stunts-stage-combat-or-physical-performance.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 - [Written agreement with groups in collaboration](../controls/written-agreement-with-groups-in-collaboration.md)
 
 ---

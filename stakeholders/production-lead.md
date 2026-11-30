@@ -74,6 +74,7 @@ The person in charge of STABS at an event or session (including workshops and [s
 ## What links here
 - [Allergen information](../controls/allergen-information.md)
 - [Backstage and working lights](../controls/backstage-and-working-lights.md)
+- [Committee meetings](../procedures/committee-meetings.md)
 - [Emergency procedures and contacts](../controls/emergency-procedures-and-contacts.md)
 - [Fire](../risks/fire.md)
 - [Fire extinguishers](../controls/fire-extinguishers.md)
@@ -103,6 +104,7 @@ The person in charge of STABS at an event or session (including workshops and [s
 - [Ventilation and fume control](../controls/ventilation-and-fume-control.md)
 - [Warning attendees in advance](../controls/warning-attendees-in-advance.md)
 - [Working at height training](../controls/working-at-height-training.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 - [Written agreement with groups in collaboration](../controls/written-agreement-with-groups-in-collaboration.md)
 
 ---

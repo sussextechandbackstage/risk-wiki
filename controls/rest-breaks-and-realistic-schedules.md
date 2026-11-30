@@ -18,10 +18,12 @@ If the Welfare Officer or production lead thinks someone is too tired to work sa
 ## What links here
 - [Hand-arm vibration](../risks/hand-arm-vibration.md)
 - [Hearing protection](../controls/hearing-protection.md)
+- [Inventory](../procedures/inventory.md)
 - [Rushed get-ins from late arrivals or unrealistic schedules](../risks/rushed-get-ins-from-late-arrivals-or-unrealistic-schedules.md)
 - [Society commitments affecting studies and wellbeing](../risks/society-commitments-affecting-studies-and-wellbeing.md)
 - [Transport](../risks/transport.md)
 - [Ventilation and fume control](../controls/ventilation-and-fume-control.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 - [Written agreement with groups in collaboration](../controls/written-agreement-with-groups-in-collaboration.md)
 
 ---

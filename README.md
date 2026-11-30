@@ -248,10 +248,17 @@ Rating = Likelihood (1–5) × Severity (1–5).
 - [Rest breaks and realistic schedules](controls/rest-breaks-and-realistic-schedules.md) (4 risks)
 - [No alcohol while working](controls/no-alcohol-while-working.md) (2 risks)
 - [Data protection](controls/data-protection.md) (2 risks)
-- [Code of conduct](controls/code-of-conduct.md) (3 risks)
 - [Specific risk assessment](controls/specific-risk-assessment.md) (10 risks)
 - [Manufacturer's instructions](controls/manufacturer-s-instructions.md) (1 risks)
 - [Good housekeeping](controls/good-housekeeping.md) (6 risks)
 - [Allergen information](controls/allergen-information.md) (2 risks)
 - [Backstage and working lights](controls/backstage-and-working-lights.md) (3 risks)
 - [Supervision](controls/supervision.md) (2 risks)
+
+## Procedures
+
+- [Inventory](procedures/inventory.md)
+- [Power tool paperwork](procedures/power-tool-paperwork.md)
+- [Committee meetings](procedures/committee-meetings.md)
+- [Code of Conduct](procedures/code-of-conduct.md)
+- [Working with STABS Policy](procedures/working-with-stabs-policy.md)

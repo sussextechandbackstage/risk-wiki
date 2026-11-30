@@ -27,6 +27,8 @@ for s in D["stakeholders"]:
                   rx=[title_rx(s["name"])] + s["aliases"]))
 for c in D["controls"]:
     P.append(dict(kind="control", id=slug(c["title"]), title=c["title"], dir="controls", src=c, rx=[title_rx(c["title"])] + c["aliases"]))
+for c in D.get("procedures", []):
+    P.append(dict(kind="procedure", id=slug(c["title"]), title=c["title"], dir="procedures", src=c, rx=[title_rx(c["title"])] + c["aliases"]))
 for r in D["risks"]:
     P.append(dict(kind="risk", id=slug(r["title"]), title=r["title"], dir="risks", src=r, rx=[title_rx(r["title"])]))
 ids = [p["id"] for p in P]
@@ -45,7 +47,7 @@ def find(text):
 
 def fields(p):  # text fields of a page, in reading order
     s = p["src"]
-    return {"risk": ["hazard", "who", "controls", "additional"], "control": ["text"], "stakeholder": ["description"],
+    return {"risk": ["hazard", "who", "controls", "additional"], "control": ["text"], "procedure": ["text"], "stakeholder": ["description"],
             "deprecated": ["who", "controls", "additional"]}[p["kind"]], s
 
 links = {}  # page id -> set of page ids it mentions (excluding itself)
@@ -58,7 +60,7 @@ risks = [p for p in P if p["kind"] == "risk"]
 score = lambda r: r["src"]["likelihood"] * r["src"]["severity"]
 RANKED = sorted(risks, key=lambda r: (-score(r), -r["src"]["severity"], r["title"].lower()))
 rank = {r["id"]: i + 1 for i, r in enumerate(RANKED)}
-ORDER = {"risk": RANKED, **{k: [p for p in P if p["kind"] == k] for k in ("control", "stakeholder")}}
+ORDER = {"risk": RANKED, **{k: [p for p in P if p["kind"] == k] for k in ("control", "procedure", "stakeholder")}}
 
 def involvement(sid):
     harmed = {r["id"] for r in risks if sid in {pid for _, _, pid in find(r["src"]["who"])}}
@@ -81,7 +83,7 @@ def rating_md(s):
     return [f"| {s['likelihood']} = {D['likelihood'][str(s['likelihood'])]} | {s['severity']} = {D['severity'][str(s['severity'])]} | **{n} ({band(n)})** |"]
 
 out = HERE
-for d in ("risks", "controls", "stakeholders", "deprecated"):
+for d in ("risks", "controls", "procedures", "stakeholders", "deprecated"):
     shutil.rmtree(os.path.join(out, d), ignore_errors=True); os.makedirs(os.path.join(out, d))
 
 for p in P:
@@ -95,7 +97,7 @@ for p in P:
               "## Controls", md_text(s["controls"], p["id"], here, seen), "",
               "## Risk rating", "", "| Likelihood (L) | Severity (S) | Rating (L × S) |", "|---|---|---|", *rating_md(s), ""]
         if s["additional"]: L += ["## Additional controls", md_text(s["additional"], p["id"], here, seen), ""]
-    elif p["kind"] == "control":
+    elif p["kind"] in ("control", "procedure"):
         L += [md_text(s["text"], p["id"], here, seen), ""]
     else:
         h, nm, via = involvement(p["id"]); allr = h | nm | via
@@ -128,7 +130,8 @@ R = ["# " + D["site"]["title"], "", D["site"]["subtitle"] + ". One page per risk
 for c in D["categories"]:
     R += [f"## {c}", "", li(f"{md_link(r['id'], '')} – {score(r)} ({band(score(r))})" for r in sorted(risks, key=lambda r: r["title"].lower()) if r["src"]["category"] == c), ""]
 R += ["## Stakeholders", "", ", ".join(md_link(p["id"], "") for p in stake), "",
-      "## Controls", "", li(f"{md_link(c['id'], '')} ({sum(BY[q]['kind'] == 'risk' for q in back[c['id']])} risks)" for c in ctrls), ""]
+      "## Controls", "", li(f"{md_link(c['id'], '')} ({sum(BY[q]['kind'] == 'risk' for q in back[c['id']])} risks)" for c in ctrls), "",
+      "## Procedures", "", li(md_link(p["id"], "") for p in P if p["kind"] == "procedure"), ""]
 open(os.path.join(out, "README.md"), "w").write("\n".join(R))
 
 # ---------- html (links itself in the browser) ----------

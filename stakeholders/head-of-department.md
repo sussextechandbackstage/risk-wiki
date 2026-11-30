@@ -27,7 +27,9 @@
 
 ## What links here
 - [Incident During an Event at an SU ran venue](../risks/incident-during-an-event-at-an-su-ran-venue.md)
+- [Inventory](../procedures/inventory.md)
 - [PAT testing](../controls/pat-testing.md)
+- [Power tool paperwork](../procedures/power-tool-paperwork.md)
 - [Production Lead](../stakeholders/production-lead.md)
 - [Production lead at every event](../controls/production-lead-at-every-event.md)
 - [Specific risk assessment](../controls/specific-risk-assessment.md)

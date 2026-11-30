@@ -8,7 +8,7 @@
 [All members](../stakeholders/society-members.md), [attendees](../stakeholders/attendees.md)
 
 ## Controls
-STABS will follow all [anti-bullying](../controls/code-of-conduct.md) and harrassment procedures that have been put in place by the [SU](../stakeholders/students-union.md). [Members](../stakeholders/society-members.md) will be periodically reminded (at least once a term) of both our [welfare resources](../controls/welfare-officer-at-events.md) (i.e. support forms for events) and the Student Union's [reporting](../controls/incident-and-fault-reporting.md) tools for instances of bullying, harrassment and welfare issues in societies. The [welfare officers](../stakeholders/welfare-officer.md) will send out a variety of support services as part of this reminder, as well as acting as a signposting service to these support mechanisms if necessary.
+STABS will follow all [anti-bullying](../procedures/code-of-conduct.md) and harrassment procedures that have been put in place by the [SU](../stakeholders/students-union.md). [Members](../stakeholders/society-members.md) will be periodically reminded (at least once a term) of both our [welfare resources](../controls/welfare-officer-at-events.md) (i.e. support forms for events) and the Student Union's [reporting](../controls/incident-and-fault-reporting.md) tools for instances of bullying, harrassment and welfare issues in societies. The [welfare officers](../stakeholders/welfare-officer.md) will send out a variety of support services as part of this reminder, as well as acting as a signposting service to these support mechanisms if necessary.
 
 ## Risk rating
 

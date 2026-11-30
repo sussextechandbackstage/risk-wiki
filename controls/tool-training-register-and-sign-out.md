@@ -17,7 +17,9 @@ STABS will keep a training register of who is signed off on which tool, and a si
 Power tools are never used [alone](../controls/no-lone-working.md) or [after drinking](../controls/no-alcohol-while-working.md).
 
 ## What links here
+- [Committee meetings](../procedures/committee-meetings.md)
 - [Inducting and training new members](../risks/inducting-and-training-new-members.md)
+- [Power tool paperwork](../procedures/power-tool-paperwork.md)
 - [Supervision](../controls/supervision.md)
 - [Trained members only](../controls/trained-members-only.md)
 - [Working at height training](../controls/working-at-height-training.md)

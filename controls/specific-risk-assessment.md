@@ -18,9 +18,11 @@ If the risk assessment has not been approved by the SU before the event, the act
 ## What links here
 - [Allergen information](../controls/allergen-information.md)
 - [Committee](../stakeholders/committee.md)
+- [Committee meetings](../procedures/committee-meetings.md)
 - [Following venue procedures](../controls/following-venue-procedures.md)
 - [Food, drink & alcohol](../risks/food-drink-alcohol.md)
 - [Group in collaboration has no risk assessment](../risks/group-in-collaboration-has-no-risk-assessment.md)
+- [Inventory](../procedures/inventory.md)
 - [Loss of safety knowledge at committee handover](../risks/loss-of-safety-knowledge-at-committee-handover.md)
 - [Noise Levels](../risks/noise-levels.md)
 - [Pyrotechnics, naked flames and candles on stage](../risks/pyrotechnics-naked-flames-and-candles-on-stage.md)
@@ -30,7 +32,8 @@ If the risk assessment has not been approved by the SU before the event, the act
 - [Unclear responsibilities when working with other societies](../risks/unclear-responsibilities-when-working-with-other-societies.md)
 - [Undeclared effects, props or substances brought on the day](../risks/undeclared-effects-props-or-substances-brought-on-the-day.md)
 - [Working at height training](../controls/working-at-height-training.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 - [Written agreement with groups in collaboration](../controls/written-agreement-with-groups-in-collaboration.md)
 
 ---
-← [Code of conduct](../controls/code-of-conduct.md) · [Manufacturer's instructions](../controls/manufacturer-s-instructions.md) →
+← [Data protection](../controls/data-protection.md) · [Manufacturer's instructions](../controls/manufacturer-s-instructions.md) →

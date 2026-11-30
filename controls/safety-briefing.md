@@ -21,6 +21,7 @@ Nobody is given access to the stage, backstage or STABS kit until they have been
 - [First aid](../controls/first-aid.md)
 - [Members of groups in collaboration skipping the safety briefing](../risks/members-of-groups-in-collaboration-skipping-the-safety-briefing.md)
 - [Production lead at every event](../controls/production-lead-at-every-event.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Right to stop work](../controls/right-to-stop-work.md) · [Emergency procedures and contacts](../controls/emergency-procedures-and-contacts.md) →

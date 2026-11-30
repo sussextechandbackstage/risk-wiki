@@ -4,7 +4,7 @@
 
 Everyone who is a member of STABS.
 
-**Involved in 85 of 87 risks** (may be harmed in 81, named in 22, through controls in 45).
+**Involved in 85 of 87 risks** (may be harmed in 81, named in 22, through controls in 44).
 
 ## Involved in
 - [Accessibility of sessions and spaces](../risks/accessibility-of-sessions-and-spaces.md)
@@ -101,7 +101,7 @@ Everyone who is a member of STABS.
 - [Burns from hot tools](../risks/burns-from-hot-tools.md)
 - [Bystanders hit during tool use](../risks/bystanders-hit-during-tool-use.md)
 - [Chain hoists and flying systems](../risks/chain-hoists-and-flying-systems.md)
-- [Code of conduct](../controls/code-of-conduct.md)
+- [Code of Conduct](../procedures/code-of-conduct.md)
 - [Confined or awkward spaces](../risks/confined-or-awkward-spaces.md)
 - [Conflict with groups in collaboration over safety decisions](../risks/conflict-with-groups-in-collaboration-over-safety-decisions.md)
 - [Dark backstage areas, stage edges and pits](../risks/dark-backstage-areas-stage-edges-and-pits.md)
@@ -193,6 +193,7 @@ Everyone who is a member of STABS.
 - [Welfare officer at events](../controls/welfare-officer-at-events.md)
 - [Working at height](../risks/working-at-height.md)
 - [Working at height training](../controls/working-at-height-training.md)
+- [Working with STABS Policy](../procedures/working-with-stabs-policy.md)
 
 ---
 ← [Driver](../stakeholders/driver.md) · [New Members](../stakeholders/new-members.md) →

@@ -1,6 +1,6 @@
-# Code of conduct
+# Code of Conduct
 
-> Control · [Back to index](../README.md)
+> Procedure · [Back to index](../README.md)
 
 [All members](../stakeholders/society-members.md) follow the STABS code of conduct, in person and online. Breaches are handled through the [SU](../stakeholders/students-union.md)-aligned three-strike system, with clear rules for when a strike may be escalated.
 
@@ -22,4 +22,4 @@ Serious breaches may skip straight to a higher strike, in line with the escalati
 - [SU reporting form](../controls/su-reporting-form.md)
 
 ---
-← [Data protection](../controls/data-protection.md) · [Specific risk assessment](../controls/specific-risk-assessment.md) →
+← [Committee meetings](../procedures/committee-meetings.md) · [Working with STABS Policy](../procedures/working-with-stabs-policy.md) →
